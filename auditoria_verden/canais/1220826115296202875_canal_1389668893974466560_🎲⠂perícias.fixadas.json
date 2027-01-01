@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1389676451976056924",
+    "canal_id": "1389668893974466560",
+    "autor": "Carl-bot#1536",
+    "autor_id": "235148962103951360",
+    "bot": true,
+    "conteudo": "",
+    "data": "2025-07-01T18:38:05.091000+00:00",
+    "editada_em": null,
+    "fixada": true,
+    "anexos": [],
+    "embeds": [
+      {
+        "titulo": "Perícias!",
+        "descricao": "Clique para selecionar suas perícias!\n\nAgilidade: 🏃‍♂️\nLábia: 🗣️\nIntuição: 🌌\nIntimidação: 😠\nIniciativa: ⚡\nDisfarce: 🎭\nSensibilidade à Magia: ✨\nFurtividade: 🕵️‍♂️\nPercepção: 👀\nSobrevivência: 🌲\nObservação: 🔍\nRaciocínio Rápido: 🧠",
+        "url": null,
+        "autor": null,
+        "campos": []
+      }
+    ],
+    "responde_a": null,
+    "reacoes": [],
+    "stickers": []
+  },
+  {
+    "id": "1389670074918633593",
+    "canal_id": "1389668893974466560",
+    "autor": "kyooooh_",
+    "autor_id": "610972571411808268",
+    "bot": false,
+    "conteudo": "**✦【 PERÍCIAS EM VERDEN AF 】✦**\n\n*“Você não é só o que carrega. É o que sabe fazer com o que carrega.”*\n\n**O que são Perícias?**\n\nAs **Perícias** representam o que seu personagem sabe fazer bem — seja usar uma espada, mentir sem gaguejar ou farejar magia no ar.\nElas definem suas especialidades e influenciam **rolagens de dados importantes durante as aventuras**.\n\n**🎓 Cada personagem pode escolher até **3 Perícias**.**\n\nAgilidade: Destreza  \nLábia: Carisma  \nIntuição: Sabedoria  \nIntimidação: Carisma \nIniciativa: Destreza\nDisfarce: Carisma  \nSensibilidade à Magia: Sabedoria  \nFurtividade: Destreza  \nPercepção: Sabedoria  \nSobrevivência: Destreza  \nObservação: Carisma\nRaciocínio Rápido: Sabedoria\n\n\n\n** 🎲 Como funcionam as jogadas no Discord?**\n\nDurante as aventuras, o narrador pode pedir uma **rolagem de dado** envolvendo alguma Perícia.\n\nSe a ação estiver ligada a uma das suas Perícias:\n\n* Role **2 dados de 20 lados (2d20)** usando o comando:\n\n\n* /r 2d20*\n\n\n  *(ou simplesmente digite: `2d20` com o Rollem)*\n* Fique com o **maior resultado** entre os dois.\n\n💬 Se você tiver **2 ou mais Perícias com a mesma Habilidade-Chave**, adicione **+2 ao resultado final**.\n\n\n**✧ Exemplo prático no Discord:**\n\n> 🧝 Você tenta convencer um guarda usando sua **Lábia** (baseada em Carisma).\n> Você digita no chat: `!2d20`\n> O Rollem responde: `8 e 17 → Resultado: 17`\n> Como você tem **2 perícias de Carisma**, você soma +2 → Resultado final: **19**\n\n\n** 🤔 E se eu tiver uma Perícia?**\n\nCom apenas uma Perícia aplicável, você faz apenas **uma rolagem normal**:\n\n`1d20`\n\nE torça para os dados te amarem.\n\n** 🤔 E se eu não tiver uma Perícia?**\n\nSem nenhuma Perícia aplicável, você faz apenas **um d30 e espere que venha acima de 15**:\n\n`1d30`\n\n** 🧪 Rolar dados no Discord**\n\nO servidor já possui o bot **Rollem**, que entende comandos como:\n\n`1d20        → Rola um dado de 20 lados  `\n`2d20        → Rola dois dados de 20 lados  `\n`1d20+2      → Adiciona bônus na rolagem`",
+    "data": "2025-07-01T18:12:44.682000+00:00",
+    "editada_em": "2025-11-23T14:23:16.306000+00:00",
+    "fixada": true,
+    "anexos": [],
+    "embeds": [],
+    "responde_a": null,
+    "reacoes": [],
+    "stickers": []
+  }
+]

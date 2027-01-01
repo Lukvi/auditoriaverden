@@ -1,0 +1,5697 @@
+{
+  "servidor": {
+    "nome": "⇝Verden Af Fortællinger⇜",
+    "id": "1220826115296202875",
+    "membros": 25,
+    "data_auditoria": "2027-01-01T21:39:44.926102+00:00"
+  },
+  "cargos": [
+    {
+      "id": "1220826115296202875",
+      "nome": "@everyone",
+      "posicao": 0,
+      "cor": "#000000",
+      "permissoes": [
+        "create_instant_invite",
+        "add_reactions",
+        "stream",
+        "send_messages",
+        "embed_links",
+        "attach_files",
+        "read_message_history",
+        "external_emojis",
+        "connect",
+        "speak",
+        "use_voice_activation",
+        "change_nickname",
+        "use_application_commands",
+        "request_to_speak",
+        "create_public_threads",
+        "create_private_threads",
+        "external_stickers",
+        "send_messages_in_threads",
+        "use_embedded_activities",
+        "use_soundboard",
+        "use_external_sounds",
+        "send_voice_messages",
+        "set_voice_channel_status",
+        "send_polls",
+        "use_external_apps"
+      ]
+    },
+    {
+      "id": "1532203611264909482",
+      "nome": "adm",
+      "posicao": 1,
+      "cor": "#000000",
+      "permissoes": [
+        "administrator"
+      ]
+    },
+    {
+      "id": "1452835262899159192",
+      "nome": ".",
+      "posicao": 2,
+      "cor": "#979c9f",
+      "permissoes": []
+    },
+    {
+      "id": "1452141873689788460",
+      "nome": "Tupperbox",
+      "posicao": 3,
+      "cor": "#000000",
+      "permissoes": [
+        "add_reactions",
+        "read_messages",
+        "send_messages",
+        "manage_messages",
+        "embed_links",
+        "attach_files",
+        "read_message_history",
+        "external_emojis",
+        "manage_webhooks",
+        "send_messages_in_threads"
+      ]
+    },
+    {
+      "id": "1389296438843801764",
+      "nome": "Player",
+      "posicao": 4,
+      "cor": "#2ecc71",
+      "permissoes": []
+    },
+    {
+      "id": "1389674809151193108",
+      "nome": "Disfarce",
+      "posicao": 5,
+      "cor": "#3498db",
+      "permissoes": []
+    },
+    {
+      "id": "1389674597288378388",
+      "nome": "Raciocínio Rápido",
+      "posicao": 6,
+      "cor": "#3498db",
+      "permissoes": []
+    },
+    {
+      "id": "1389672861102247976",
+      "nome": "Intimidação",
+      "posicao": 7,
+      "cor": "#3498db",
+      "permissoes": []
+    },
+    {
+      "id": "1389672395517722734",
+      "nome": "Observação",
+      "posicao": 8,
+      "cor": "#9b59b6",
+      "permissoes": []
+    },
+    {
+      "id": "1389672358230364240",
+      "nome": "Percepção",
+      "posicao": 9,
+      "cor": "#9b59b6",
+      "permissoes": []
+    },
+    {
+      "id": "1389672253435674624",
+      "nome": "Sobrevivência",
+      "posicao": 10,
+      "cor": "#e74c3c",
+      "permissoes": []
+    },
+    {
+      "id": "1389672195789295747",
+      "nome": "Furtividade",
+      "posicao": 11,
+      "cor": "#e74c3c",
+      "permissoes": []
+    },
+    {
+      "id": "1389672136238694610",
+      "nome": "Sensibilidade à Magia",
+      "posicao": 12,
+      "cor": "#9b59b6",
+      "permissoes": []
+    },
+    {
+      "id": "1389672069826089020",
+      "nome": "Iniciativa",
+      "posicao": 13,
+      "cor": "#e74c3c",
+      "permissoes": []
+    },
+    {
+      "id": "1389672013106253844",
+      "nome": "Intuição",
+      "posicao": 14,
+      "cor": "#9b59b6",
+      "permissoes": []
+    },
+    {
+      "id": "1389671945859236093",
+      "nome": "Lábia",
+      "posicao": 15,
+      "cor": "#3498db",
+      "permissoes": []
+    },
+    {
+      "id": "1389671862736261221",
+      "nome": "Agilidade",
+      "posicao": 16,
+      "cor": "#e74c3c",
+      "permissoes": []
+    },
+    {
+      "id": "1388351313187962921",
+      "nome": "FODÃO",
+      "posicao": 17,
+      "cor": "#2ecc71",
+      "permissoes": [
+        "create_instant_invite",
+        "kick_members",
+        "ban_members",
+        "manage_channels",
+        "manage_guild",
+        "add_reactions",
+        "view_audit_log",
+        "priority_speaker",
+        "stream",
+        "read_messages",
+        "send_messages",
+        "send_tts_messages",
+        "manage_messages",
+        "embed_links",
+        "attach_files",
+        "read_message_history",
+        "mention_everyone",
+        "external_emojis",
+        "connect",
+        "speak",
+        "mute_members",
+        "deafen_members",
+        "move_members",
+        "use_voice_activation",
+        "change_nickname",
+        "manage_nicknames",
+        "manage_roles",
+        "manage_webhooks",
+        "manage_expressions",
+        "use_application_commands",
+        "manage_events",
+        "manage_threads",
+        "create_public_threads",
+        "create_private_threads",
+        "external_stickers",
+        "send_messages_in_threads",
+        "use_embedded_activities",
+        "moderate_members",
+        "use_soundboard",
+        "create_expressions",
+        "create_events",
+        "use_external_sounds",
+        "send_voice_messages",
+        "set_voice_channel_status",
+        "send_polls",
+        "use_external_apps",
+        "pin_messages",
+        "bypass_slowmode"
+      ]
+    },
+    {
+      "id": "1389293820264317090",
+      "nome": "Gedemand",
+      "posicao": 18,
+      "cor": "#a84300",
+      "permissoes": []
+    },
+    {
+      "id": "1389292802751336549",
+      "nome": "Morto-Vivo",
+      "posicao": 19,
+      "cor": "#1b1b1b",
+      "permissoes": []
+    },
+    {
+      "id": "1389292730852835491",
+      "nome": "Aerkeengel",
+      "posicao": 20,
+      "cor": "#ffffff",
+      "permissoes": []
+    },
+    {
+      "id": "1389292592973217832",
+      "nome": "Pandarino",
+      "posicao": 21,
+      "cor": "#bdbdbd",
+      "permissoes": []
+    },
+    {
+      "id": "1389292524975292497",
+      "nome": "Anão",
+      "posicao": 22,
+      "cor": "#546e7a",
+      "permissoes": []
+    },
+    {
+      "id": "1389292364526522439",
+      "nome": "Troll",
+      "posicao": 23,
+      "cor": "#2ecc71",
+      "permissoes": []
+    },
+    {
+      "id": "1389292316354674839",
+      "nome": "Tauren",
+      "posicao": 24,
+      "cor": "#992d22",
+      "permissoes": []
+    },
+    {
+      "id": "1389292203284889793",
+      "nome": "Fada",
+      "posicao": 25,
+      "cor": "#fb00ff",
+      "permissoes": []
+    },
+    {
+      "id": "1389292125132165200",
+      "nome": "Sereira",
+      "posicao": 26,
+      "cor": "#206694",
+      "permissoes": []
+    },
+    {
+      "id": "1389292065380368526",
+      "nome": "Centauro",
+      "posicao": 27,
+      "cor": "#e67e22",
+      "permissoes": []
+    },
+    {
+      "id": "1389291899860418692",
+      "nome": "Norder",
+      "posicao": 28,
+      "cor": "#3498db",
+      "permissoes": []
+    },
+    {
+      "id": "1389291817106931854",
+      "nome": "Elfo Cinzento",
+      "posicao": 29,
+      "cor": "#6b6b6b",
+      "permissoes": []
+    },
+    {
+      "id": "1389291712379359232",
+      "nome": "Elfo Noturno",
+      "posicao": 30,
+      "cor": "#9b59b6",
+      "permissoes": []
+    },
+    {
+      "id": "1389289964696764558",
+      "nome": "carl-bot",
+      "posicao": 31,
+      "cor": "#000000",
+      "permissoes": [
+        "kick_members",
+        "ban_members",
+        "manage_channels",
+        "manage_guild",
+        "add_reactions",
+        "view_audit_log",
+        "read_messages",
+        "send_messages",
+        "manage_messages",
+        "embed_links",
+        "attach_files",
+        "read_message_history",
+        "mention_everyone",
+        "external_emojis",
+        "connect",
+        "speak",
+        "mute_members",
+        "change_nickname",
+        "manage_nicknames",
+        "manage_roles",
+        "manage_webhooks",
+        "manage_expressions",
+        "use_application_commands",
+        "manage_threads",
+        "send_messages_in_threads",
+        "moderate_members",
+        "create_expressions",
+        "pin_messages",
+        "bypass_slowmode"
+      ]
+    },
+    {
+      "id": "1389084530392043540",
+      "nome": "Humano",
+      "posicao": 32,
+      "cor": "#000000",
+      "permissoes": []
+    },
+    {
+      "id": "1220869942724001804",
+      "nome": "rollem",
+      "posicao": 33,
+      "cor": "#000000",
+      "permissoes": [
+        "send_messages",
+        "read_message_history",
+        "external_emojis",
+        "create_public_threads",
+        "create_private_threads",
+        "send_messages_in_threads"
+      ]
+    },
+    {
+      "id": "1220869312492077179",
+      "nome": "Loritta",
+      "posicao": 34,
+      "cor": "#000000",
+      "permissoes": [
+        "create_instant_invite",
+        "kick_members",
+        "ban_members",
+        "administrator",
+        "manage_channels",
+        "manage_guild",
+        "view_audit_log",
+        "change_nickname",
+        "manage_nicknames",
+        "manage_roles",
+        "manage_webhooks",
+        "manage_expressions",
+        "bypass_slowmode"
+      ]
+    },
+    {
+      "id": "1220868846970339480",
+      "nome": "Dyno",
+      "posicao": 35,
+      "cor": "#000000",
+      "permissoes": [
+        "create_instant_invite",
+        "kick_members",
+        "ban_members",
+        "administrator",
+        "manage_channels",
+        "manage_guild",
+        "view_audit_log",
+        "read_messages",
+        "send_messages",
+        "manage_messages",
+        "embed_links",
+        "read_message_history",
+        "external_emojis",
+        "connect",
+        "speak",
+        "move_members",
+        "use_voice_activation",
+        "change_nickname",
+        "manage_nicknames",
+        "manage_roles",
+        "manage_webhooks",
+        "manage_expressions",
+        "external_stickers",
+        "send_messages_in_threads",
+        "moderate_members",
+        "pin_messages",
+        "bypass_slowmode"
+      ]
+    },
+    {
+      "id": "1220868586957049909",
+      "nome": "Server Supervisor",
+      "posicao": 36,
+      "cor": "#000000",
+      "permissoes": [
+        "administrator"
+      ]
+    },
+    {
+      "id": "1389299542729560245",
+      "nome": "Sacerdote",
+      "posicao": 37,
+      "cor": "#ffffff",
+      "permissoes": []
+    },
+    {
+      "id": "1389299236096704672",
+      "nome": "Monge",
+      "posicao": 38,
+      "cor": "#94f0ff",
+      "permissoes": []
+    },
+    {
+      "id": "1389299469547212851",
+      "nome": "Guerreiro",
+      "posicao": 39,
+      "cor": "#757575",
+      "permissoes": []
+    },
+    {
+      "id": "1389299381051854859",
+      "nome": "Mago",
+      "posicao": 40,
+      "cor": "#71368a",
+      "permissoes": []
+    },
+    {
+      "id": "1389299295550832650",
+      "nome": "Xamã",
+      "posicao": 41,
+      "cor": "#ebebeb",
+      "permissoes": []
+    },
+    {
+      "id": "1389299028092522667",
+      "nome": "Pirata",
+      "posicao": 42,
+      "cor": "#1b1b1b",
+      "permissoes": []
+    },
+    {
+      "id": "1389298572737908796",
+      "nome": "Caçador",
+      "posicao": 43,
+      "cor": "#992d22",
+      "permissoes": []
+    },
+    {
+      "id": "1389298775138238573",
+      "nome": "Golemante",
+      "posicao": 44,
+      "cor": "#e7e7e7",
+      "permissoes": []
+    },
+    {
+      "id": "1389298699284513090",
+      "nome": "Forfatter",
+      "posicao": 45,
+      "cor": "#f1c40f",
+      "permissoes": []
+    },
+    {
+      "id": "1389298872215535708",
+      "nome": "Ladino",
+      "posicao": 46,
+      "cor": "#ec7272",
+      "permissoes": []
+    },
+    {
+      "id": "1389298639998025881",
+      "nome": "Feiticeiro",
+      "posicao": 47,
+      "cor": "#e67e22",
+      "permissoes": []
+    },
+    {
+      "id": "1389298487337816166",
+      "nome": "Cartomante",
+      "posicao": 48,
+      "cor": "#e91e63",
+      "permissoes": []
+    },
+    {
+      "id": "1389298399827984414",
+      "nome": "Bardo",
+      "posicao": 49,
+      "cor": "#502300",
+      "permissoes": []
+    },
+    {
+      "id": "1389298336841990235",
+      "nome": "Assassino",
+      "posicao": 50,
+      "cor": "#ff0000",
+      "permissoes": []
+    },
+    {
+      "id": "1389298948996468887",
+      "nome": "Paladino",
+      "posicao": 51,
+      "cor": "#ffe66b",
+      "permissoes": []
+    },
+    {
+      "id": "1389084594674077758",
+      "nome": "Bruxo",
+      "posicao": 52,
+      "cor": "#6e00ce",
+      "permissoes": []
+    },
+    {
+      "id": "1389094913437597796",
+      "nome": "Druida",
+      "posicao": 53,
+      "cor": "#2bbd68",
+      "permissoes": []
+    },
+    {
+      "id": "1388351745461194833",
+      "nome": "Bot fudido",
+      "posicao": 54,
+      "cor": "#000000",
+      "permissoes": [
+        "administrator",
+        "manage_channels",
+        "read_messages",
+        "manage_messages",
+        "manage_roles"
+      ]
+    },
+    {
+      "id": "1388930404932911197",
+      "nome": "Verden Bot",
+      "posicao": 55,
+      "cor": "#ad1457",
+      "permissoes": [
+        "administrator"
+      ]
+    },
+    {
+      "id": "1388723571605504201",
+      "nome": "Deusa",
+      "posicao": 56,
+      "cor": "#ff0000",
+      "permissoes": [
+        "create_instant_invite",
+        "kick_members",
+        "ban_members",
+        "manage_channels",
+        "manage_guild",
+        "add_reactions",
+        "view_audit_log",
+        "priority_speaker",
+        "stream",
+        "read_messages",
+        "send_messages",
+        "send_tts_messages",
+        "manage_messages",
+        "embed_links",
+        "attach_files",
+        "read_message_history",
+        "mention_everyone",
+        "external_emojis",
+        "connect",
+        "speak",
+        "mute_members",
+        "deafen_members",
+        "use_voice_activation",
+        "change_nickname",
+        "manage_nicknames",
+        "manage_roles",
+        "manage_webhooks",
+        "manage_expressions",
+        "manage_threads",
+        "create_public_threads",
+        "create_private_threads",
+        "external_stickers",
+        "send_messages_in_threads",
+        "moderate_members",
+        "use_soundboard",
+        "create_expressions",
+        "use_external_sounds",
+        "send_voice_messages",
+        "send_polls",
+        "pin_messages",
+        "bypass_slowmode"
+      ]
+    },
+    {
+      "id": "1388935770881921165",
+      "nome": "Órgão Governamental",
+      "posicao": 57,
+      "cor": "#3498db",
+      "permissoes": [
+        "administrator"
+      ]
+    },
+    {
+      "id": "1443011280418898061",
+      "nome": "CINZA",
+      "posicao": 58,
+      "cor": "#666666",
+      "permissoes": []
+    }
+  ],
+  "categorias": [
+    {
+      "id": "1220826115787063377",
+      "nome": "──────▸⎾Off RP⏌◂───────",
+      "canais": [
+        {
+          "id": "1220826115787063378",
+          "nome": "🕎⠂chat︲dos︲novatos",
+          "tipo": "text",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 0,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "create_instant_invite",
+                "add_reactions",
+                "read_messages",
+                "send_messages",
+                "send_tts_messages",
+                "embed_links",
+                "attach_files",
+                "read_message_history",
+                "mention_everyone",
+                "external_emojis",
+                "use_application_commands",
+                "external_stickers",
+                "send_messages_in_threads",
+                "use_embedded_activities",
+                "send_voice_messages",
+                "use_external_apps",
+                "pin_messages"
+              ],
+              "negadas": [
+                "manage_channels",
+                "manage_messages",
+                "manage_roles",
+                "manage_webhooks",
+                "manage_threads",
+                "create_public_threads",
+                "create_private_threads",
+                "send_polls",
+                "bypass_slowmode"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1220862613823426691",
+          "nome": "🔺⠂anúncios",
+          "tipo": "text",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 1,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1578098223795544304",
+          "nome": "📁⠂site",
+          "tipo": "text",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 2,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": [
+                "send_messages"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1220862536023543818",
+          "nome": "📁⠂fichas",
+          "tipo": "text",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 3,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220862589077159957",
+          "nome": "🧙‍♂️⠂raças︲e︲classes",
+          "tipo": "text",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 4,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1389668893974466560",
+          "nome": "🎲⠂perícias",
+          "tipo": "text",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 5,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220862650343362571",
+          "nome": "🔲⠂rolagem",
+          "tipo": "text",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 6,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220862812616654991",
+          "nome": "🌎⠂mapa",
+          "tipo": "text",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 7,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864228924325980",
+          "nome": "📖⠂missões",
+          "tipo": "text",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 8,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1388942944610025472",
+          "nome": "🤖⠂comandos",
+          "tipo": "text",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 10,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1452141964244942900",
+          "nome": "👥⠂tupperbox︲bot",
+          "tipo": "text",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 11,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1389281765671305378",
+          "nome": "🗑⠂lixeira",
+          "tipo": "text",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 12,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1439753428053004358",
+          "nome": "pra-guardar-as-coisa",
+          "tipo": "text",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 13,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1441059599716188231",
+          "nome": "📡⠂sistemas",
+          "tipo": "forum",
+          "categoria": "──────▸⎾Off RP⏌◂───────",
+          "categoria_id": "1220826115787063377",
+          "posicao": 9,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1220867138575667361",
+      "nome": "──────▸⎾RPG⏌◂───────",
+      "canais": []
+    },
+    {
+      "id": "1220864977510858754",
+      "nome": "『Territórios do Norte』",
+      "canais": [
+        {
+          "id": "1220864542712664076",
+          "nome": "👑⠂cidade︲de︲veroogh",
+          "tipo": "text",
+          "categoria": "『Territórios do Norte』",
+          "categoria_id": "1220864977510858754",
+          "posicao": 14,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864279675146280",
+          "nome": "🌄⠂montainezz",
+          "tipo": "text",
+          "categoria": "『Territórios do Norte』",
+          "categoria_id": "1220864977510858754",
+          "posicao": 15,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864781142200390",
+          "nome": "🧊⠂koold",
+          "tipo": "text",
+          "categoria": "『Territórios do Norte』",
+          "categoria_id": "1220864977510858754",
+          "posicao": 16,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863432123748352",
+          "nome": "🗼⠂muzaloth",
+          "tipo": "text",
+          "categoria": "『Territórios do Norte』",
+          "categoria_id": "1220864977510858754",
+          "posicao": 17,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864162322972743",
+          "nome": "🏠⠂geerd",
+          "tipo": "text",
+          "categoria": "『Territórios do Norte』",
+          "categoria_id": "1220864977510858754",
+          "posicao": 18,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220868026300239945",
+          "nome": "🏠⠂juttok",
+          "tipo": "text",
+          "categoria": "『Territórios do Norte』",
+          "categoria_id": "1220864977510858754",
+          "posicao": 19,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863244730630145",
+          "nome": "🛕⠂templo︲yak",
+          "tipo": "text",
+          "categoria": "『Territórios do Norte』",
+          "categoria_id": "1220864977510858754",
+          "posicao": 20,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863513912934451",
+          "nome": "🧊⠂aslogy",
+          "tipo": "text",
+          "categoria": "『Territórios do Norte』",
+          "categoria_id": "1220864977510858754",
+          "posicao": 21,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863741210656858",
+          "nome": "🌲⠂floresta︲kartoffel",
+          "tipo": "text",
+          "categoria": "『Territórios do Norte』",
+          "categoria_id": "1220864977510858754",
+          "posicao": 22,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864076738068642",
+          "nome": "🌲⠂floresta︲brottus",
+          "tipo": "text",
+          "categoria": "『Territórios do Norte』",
+          "categoria_id": "1220864977510858754",
+          "posicao": 23,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864691216187463",
+          "nome": "🏠⠂suttbahr",
+          "tipo": "text",
+          "categoria": "『Territórios do Norte』",
+          "categoria_id": "1220864977510858754",
+          "posicao": 24,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864144979525742",
+          "nome": "⚔⠂arena︲chronyth",
+          "tipo": "text",
+          "categoria": "『Territórios do Norte』",
+          "categoria_id": "1220864977510858754",
+          "posicao": 25,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1220865234844258455",
+      "nome": "『Territórios do Sul』",
+      "canais": [
+        {
+          "id": "1220864590640971798",
+          "nome": "👑⠂cidade︲de︲jord",
+          "tipo": "text",
+          "categoria": "『Territórios do Sul』",
+          "categoria_id": "1220865234844258455",
+          "posicao": 26,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863536494940311",
+          "nome": "⛓⠂destemor",
+          "tipo": "text",
+          "categoria": "『Territórios do Sul』",
+          "categoria_id": "1220865234844258455",
+          "posicao": 27,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863701628751972",
+          "nome": "⛺⠂ilha︲merkelig",
+          "tipo": "text",
+          "categoria": "『Territórios do Sul』",
+          "categoria_id": "1220865234844258455",
+          "posicao": 28,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863813201432747",
+          "nome": "🌅⠂lago︲ged",
+          "tipo": "text",
+          "categoria": "『Territórios do Sul』",
+          "categoria_id": "1220865234844258455",
+          "posicao": 29,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863921926307860",
+          "nome": "🏠⠂okse",
+          "tipo": "text",
+          "categoria": "『Territórios do Sul』",
+          "categoria_id": "1220865234844258455",
+          "posicao": 30,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863961793167446",
+          "nome": "🌅⠂rio︲synor",
+          "tipo": "text",
+          "categoria": "『Territórios do Sul』",
+          "categoria_id": "1220865234844258455",
+          "posicao": 31,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864403738722464",
+          "nome": "🌅⠂pântano︲kapenge",
+          "tipo": "text",
+          "categoria": "『Territórios do Sul』",
+          "categoria_id": "1220865234844258455",
+          "posicao": 32,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864819285201087",
+          "nome": "🌅⠂pântano︲nadder",
+          "tipo": "text",
+          "categoria": "『Territórios do Sul』",
+          "categoria_id": "1220865234844258455",
+          "posicao": 33,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864858640351242",
+          "nome": "🌲⠂floresta︲gron",
+          "tipo": "text",
+          "categoria": "『Territórios do Sul』",
+          "categoria_id": "1220865234844258455",
+          "posicao": 34,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864201925591241",
+          "nome": "⚓⠂karamarraw",
+          "tipo": "text",
+          "categoria": "『Territórios do Sul』",
+          "categoria_id": "1220865234844258455",
+          "posicao": 35,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1442915028075548744",
+          "nome": "⛓⠂calabouço︲motry",
+          "tipo": "text",
+          "categoria": "『Territórios do Sul』",
+          "categoria_id": "1220865234844258455",
+          "posicao": 36,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1220865282365587556",
+      "nome": "『Territórios do Leste』",
+      "canais": [
+        {
+          "id": "1220863203609804872",
+          "nome": "👑⠂cidade︲de︲flerin",
+          "tipo": "text",
+          "categoria": "『Territórios do Leste』",
+          "categoria_id": "1220865282365587556",
+          "posicao": 37,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863938766569472",
+          "nome": "🌅⠂rio︲real",
+          "tipo": "text",
+          "categoria": "『Territórios do Leste』",
+          "categoria_id": "1220865282365587556",
+          "posicao": 38,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863985604100097",
+          "nome": "🌅⠂rio︲kejne",
+          "tipo": "text",
+          "categoria": "『Territórios do Leste』",
+          "categoria_id": "1220865282365587556",
+          "posicao": 39,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864017048928378",
+          "nome": "🌅⠂pântano︲palusfor",
+          "tipo": "text",
+          "categoria": "『Territórios do Leste』",
+          "categoria_id": "1220865282365587556",
+          "posicao": 40,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864307143770122",
+          "nome": "⛺⠂campos︲malditos",
+          "tipo": "text",
+          "categoria": "『Territórios do Leste』",
+          "categoria_id": "1220865282365587556",
+          "posicao": 41,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864432230498425",
+          "nome": "🏠⠂vertaeg",
+          "tipo": "text",
+          "categoria": "『Territórios do Leste』",
+          "categoria_id": "1220865282365587556",
+          "posicao": 42,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864624837263380",
+          "nome": "🏠⠂hjam",
+          "tipo": "text",
+          "categoria": "『Territórios do Leste』",
+          "categoria_id": "1220865282365587556",
+          "posicao": 43,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864724367839382",
+          "nome": "🏠⠂villaes",
+          "tipo": "text",
+          "categoria": "『Territórios do Leste』",
+          "categoria_id": "1220865282365587556",
+          "posicao": 44,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864751819558952",
+          "nome": "🌞⠂yettus",
+          "tipo": "text",
+          "categoria": "『Territórios do Leste』",
+          "categoria_id": "1220865282365587556",
+          "posicao": 45,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1388999808966201464",
+          "nome": "🌊⠂mar︲hojre",
+          "tipo": "text",
+          "categoria": "『Territórios do Leste』",
+          "categoria_id": "1220865282365587556",
+          "posicao": 46,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1220865304490545262",
+      "nome": "『Territórios do Oeste』",
+      "canais": [
+        {
+          "id": "1220864484084678687",
+          "nome": "👑⠂cidade︲de︲nagdaar",
+          "tipo": "text",
+          "categoria": "『Territórios do Oeste』",
+          "categoria_id": "1220865304490545262",
+          "posicao": 47,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1463740669070803096",
+          "nome": "🏠⠂hyjnottir",
+          "tipo": "text",
+          "categoria": "『Territórios do Oeste』",
+          "categoria_id": "1220865304490545262",
+          "posicao": 48,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863835922108537",
+          "nome": "🌊⠂mar︲venstre",
+          "tipo": "text",
+          "categoria": "『Territórios do Oeste』",
+          "categoria_id": "1220865304490545262",
+          "posicao": 50,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863872433651824",
+          "nome": "⛺⠂campos︲sussurrantes",
+          "tipo": "text",
+          "categoria": "『Territórios do Oeste』",
+          "categoria_id": "1220865304490545262",
+          "posicao": 51,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1443007746919366758",
+          "nome": "🏠⠂barvyl",
+          "tipo": "text",
+          "categoria": "『Territórios do Oeste』",
+          "categoria_id": "1220865304490545262",
+          "posicao": 52,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864113350017154",
+          "nome": "🕍⠂templo︲casthiel",
+          "tipo": "text",
+          "categoria": "『Territórios do Oeste』",
+          "categoria_id": "1220865304490545262",
+          "posicao": 53,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1220865467296780298",
+      "nome": "『Territórios Centrais』",
+      "canais": [
+        {
+          "id": "1220863273302229033",
+          "nome": "🌲⠂floresta︲morke",
+          "tipo": "text",
+          "categoria": "『Territórios Centrais』",
+          "categoria_id": "1220865467296780298",
+          "posicao": 54,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863776300077147",
+          "nome": "🌅⠂intercessão︲dos︲rios",
+          "tipo": "text",
+          "categoria": "『Territórios Centrais』",
+          "categoria_id": "1220865467296780298",
+          "posicao": 55,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863908160733296",
+          "nome": "⛺⠂campos︲verderinos",
+          "tipo": "text",
+          "categoria": "『Territórios Centrais』",
+          "categoria_id": "1220865467296780298",
+          "posicao": 56,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864371400642650",
+          "nome": "🌅⠂rio︲úrdrio",
+          "tipo": "text",
+          "categoria": "『Territórios Centrais』",
+          "categoria_id": "1220865467296780298",
+          "posicao": 57,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220864670651650070",
+          "nome": "🌅⠂pântano︲verlaaf",
+          "tipo": "text",
+          "categoria": "『Territórios Centrais』",
+          "categoria_id": "1220865467296780298",
+          "posicao": 58,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1220865558904307803",
+      "nome": "『Maariz』",
+      "canais": [
+        {
+          "id": "1442163047115391129",
+          "nome": "🏴‍☠️⠂norona",
+          "tipo": "text",
+          "categoria": "『Maariz』",
+          "categoria_id": "1220865558904307803",
+          "posicao": 59,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1442163021823869040",
+          "nome": "🏴‍☠️⠂ilhabela",
+          "tipo": "text",
+          "categoria": "『Maariz』",
+          "categoria_id": "1220865558904307803",
+          "posicao": 60,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1442162993734615164",
+          "nome": "🏴‍☠️⠂tortuga",
+          "tipo": "text",
+          "categoria": "『Maariz』",
+          "categoria_id": "1220865558904307803",
+          "posicao": 61,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1442163069173371006",
+          "nome": "🏴‍☠️⠂sancarib",
+          "tipo": "text",
+          "categoria": "『Maariz』",
+          "categoria_id": "1220865558904307803",
+          "posicao": 62,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1442163092350963772",
+          "nome": "🏴‍☠️⠂sodom",
+          "tipo": "text",
+          "categoria": "『Maariz』",
+          "categoria_id": "1220865558904307803",
+          "posicao": 63,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1442163115562107051",
+          "nome": "🏴‍☠️⠂manari",
+          "tipo": "text",
+          "categoria": "『Maariz』",
+          "categoria_id": "1220865558904307803",
+          "posicao": 64,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1442163134814224495",
+          "nome": "🏴‍☠️⠂bahabas",
+          "tipo": "text",
+          "categoria": "『Maariz』",
+          "categoria_id": "1220865558904307803",
+          "posicao": 65,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1442163182876495882",
+          "nome": "🏴‍☠️⠂barba︲douro",
+          "tipo": "text",
+          "categoria": "『Maariz』",
+          "categoria_id": "1220865558904307803",
+          "posicao": 66,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1442164629387218984",
+          "nome": "🏴‍☠️⠂golfo︲de︲davy",
+          "tipo": "text",
+          "categoria": "『Maariz』",
+          "categoria_id": "1220865558904307803",
+          "posicao": 67,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1220867024088076429",
+      "nome": "『Outros Territórios』",
+      "canais": [
+        {
+          "id": "1220863570015813792",
+          "nome": "🏴‍☠️⠂libertalia",
+          "tipo": "text",
+          "categoria": "『Outros Territórios』",
+          "categoria_id": "1220867024088076429",
+          "posicao": 68,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863665767583845",
+          "nome": "🏰⠂reino︲de︲avalon",
+          "tipo": "text",
+          "categoria": "『Outros Territórios』",
+          "categoria_id": "1220867024088076429",
+          "posicao": 69,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1220863314796609667",
+          "nome": "⛓⠂armada︲de︲merlim",
+          "tipo": "text",
+          "categoria": "『Outros Territórios』",
+          "categoria_id": "1220867024088076429",
+          "posicao": 70,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1220865796130209893",
+      "nome": "『Territórios Divinos』",
+      "canais": [
+        {
+          "id": "1220864335975415828",
+          "nome": "💀⠂submundo",
+          "tipo": "text",
+          "categoria": "『Territórios Divinos』",
+          "categoria_id": "1220865796130209893",
+          "posicao": 71,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": "Player",
+              "alvo_id": "1389296438843801764",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1532207263245275136",
+          "nome": "🏛️⠂a︲necrópole",
+          "tipo": "text",
+          "categoria": "『Territórios Divinos』",
+          "categoria_id": "1220865796130209893",
+          "posicao": 72,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1532203974281662637",
+          "nome": "🧂⠂ruínas︲de︲sal",
+          "tipo": "text",
+          "categoria": "『Territórios Divinos』",
+          "categoria_id": "1220865796130209893",
+          "posicao": 73,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            },
+            {
+              "alvo": ".",
+              "alvo_id": "1452835262899159192",
+              "tipo": "cargo",
+              "permitidas": [
+                "read_messages"
+              ],
+              "negadas": []
+            }
+          ]
+        },
+        {
+          "id": "1532208831441014944",
+          "nome": "🌊⠂pântano︲aqueron",
+          "tipo": "text",
+          "categoria": "『Territórios Divinos』",
+          "categoria_id": "1220865796130209893",
+          "posicao": 74,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1532210099840487534",
+          "nome": "🥩⠂desfiladeiro︲putrefato",
+          "tipo": "text",
+          "categoria": "『Territórios Divinos』",
+          "categoria_id": "1220865796130209893",
+          "posicao": 75,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1532210654373478492",
+          "nome": "📜⠂sepulcrário︲coriáceo",
+          "tipo": "text",
+          "categoria": "『Territórios Divinos』",
+          "categoria_id": "1220865796130209893",
+          "posicao": 76,
+          "descricao": null,
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1532211343367602338",
+          "nome": "⚙️⠂vermículo",
+          "tipo": "text",
+          "categoria": "『Territórios Divinos』",
+          "categoria_id": "1220865796130209893",
+          "posicao": 77,
+          "descricao": "O Vermículo é o pesadelo industrial do Submundo — uma usina arcaica e biomecânica onde ocorre a moagem e o apagamento das almas que fracassaram. Uma fundição colossal cruzada por chaminés tortas que cospem fuligem vermelha e tubulações metálicas flexíveis que se contorcem como intestinos de ferro. O ar é denso, abafado e tomado pelo cheiro de ferrugem, graxa sintética e ozônio.\n\n⚠️ Avisos:\n▪ Guerra de Guerrilha: Muita cobertura pesada para combates de curta e média distância.\n▪ O Descarte de Morke: Cair nas esteiras da borda resulta em queda livre no Abismo e apagamento instantâneo da alma.\n▪ Conecta-se ao <#1532210654373478492>  a Leste; em todas as outras direções, desfaz-se sobre o precipício infinito.",
+          "permissoes": [
+            {
+              "alvo": "@everyone",
+              "alvo_id": "1220826115296202875",
+              "tipo": "cargo",
+              "permitidas": [],
+              "negadas": [
+                "read_messages"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1220868432397074542",
+      "nome": "Chats de Voz",
+      "canais": [
+        {
+          "id": "1220868478165323816",
+          "nome": "Chat de voz",
+          "tipo": "voice",
+          "categoria": "Chats de Voz",
+          "categoria_id": "1220868432397074542",
+          "posicao": 0,
+          "descricao": null,
+          "permissoes": []
+        }
+      ]
+    }
+  ],
+  "canais": [
+    {
+      "id": "1578098223795544304",
+      "nome": "📁⠂site",
+      "tipo": "text",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 2,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": [
+            "send_messages"
+          ]
+        }
+      ],
+      "exportacao": {
+        "canal": "📁⠂site",
+        "id": "1578098223795544304",
+        "arquivo": "1220826115296202875_canal_1578098223795544304_📁⠂site.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864403738722464",
+      "nome": "🌅⠂pântano︲kapenge",
+      "tipo": "text",
+      "categoria": "『Territórios do Sul』",
+      "categoria_id": "1220865234844258455",
+      "posicao": 32,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌅⠂pântano︲kapenge",
+        "id": "1220864403738722464",
+        "arquivo": "1220826115296202875_canal_1220864403738722464_🌅⠂pântano︲kapenge.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220862650343362571",
+      "nome": "🔲⠂rolagem",
+      "tipo": "text",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 6,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🔲⠂rolagem",
+        "id": "1220862650343362571",
+        "arquivo": "1220826115296202875_canal_1220862650343362571_🔲⠂rolagem.jsonl",
+        "novas_mensagens": 96,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864542712664076",
+      "nome": "👑⠂cidade︲de︲veroogh",
+      "tipo": "text",
+      "categoria": "『Territórios do Norte』",
+      "categoria_id": "1220864977510858754",
+      "posicao": 14,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "👑⠂cidade︲de︲veroogh",
+        "id": "1220864542712664076",
+        "arquivo": "1220826115296202875_canal_1220864542712664076_👑⠂cidade︲de︲veroogh.jsonl",
+        "novas_mensagens": 357,
+        "status": "concluido"
+      },
+      "threads": [
+        {
+          "canal": "Asterium - Sede da Clave",
+          "id": "1440350639807922367",
+          "arquivo": "1220826115296202875_thread_1440350639807922367_Asterium - Sede da Clave.jsonl",
+          "novas_mensagens": 1095,
+          "status": "concluido"
+        },
+        {
+          "canal": "Celas da Clave.",
+          "id": "1443772733543547022",
+          "arquivo": "1220826115296202875_thread_1443772733543547022_Celas da Clave..jsonl",
+          "novas_mensagens": 5,
+          "status": "concluido"
+        }
+      ]
+    },
+    {
+      "id": "1442163115562107051",
+      "nome": "🏴‍☠️⠂manari",
+      "tipo": "text",
+      "categoria": "『Maariz』",
+      "categoria_id": "1220865558904307803",
+      "posicao": 64,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏴‍☠️⠂manari",
+        "id": "1442163115562107051",
+        "arquivo": "1220826115296202875_canal_1442163115562107051_🏴‍☠️⠂manari.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864113350017154",
+      "nome": "🕍⠂templo︲casthiel",
+      "tipo": "text",
+      "categoria": "『Territórios do Oeste』",
+      "categoria_id": "1220865304490545262",
+      "posicao": 53,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🕍⠂templo︲casthiel",
+        "id": "1220864113350017154",
+        "arquivo": "1220826115296202875_canal_1220864113350017154_🕍⠂templo︲casthiel.jsonl",
+        "novas_mensagens": 281,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863513912934451",
+      "nome": "🧊⠂aslogy",
+      "tipo": "text",
+      "categoria": "『Territórios do Norte』",
+      "categoria_id": "1220864977510858754",
+      "posicao": 21,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🧊⠂aslogy",
+        "id": "1220863513912934451",
+        "arquivo": "1220826115296202875_canal_1220863513912934451_🧊⠂aslogy.jsonl",
+        "novas_mensagens": 1,
+        "status": "concluido"
+      },
+      "threads": [
+        {
+          "canal": "Alta Babilônia",
+          "id": "1389352256494768148",
+          "arquivo": "1220826115296202875_thread_1389352256494768148_Alta Babilônia.jsonl",
+          "novas_mensagens": 38,
+          "status": "concluido"
+        }
+      ]
+    },
+    {
+      "id": "1220864335975415828",
+      "nome": "💀⠂submundo",
+      "tipo": "text",
+      "categoria": "『Territórios Divinos』",
+      "categoria_id": "1220865796130209893",
+      "posicao": 71,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "💀⠂submundo",
+        "id": "1220864335975415828",
+        "arquivo": "1220826115296202875_canal_1220864335975415828_💀⠂submundo.jsonl",
+        "novas_mensagens": 384,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220862536023543818",
+      "nome": "📁⠂fichas",
+      "tipo": "text",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 3,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "📁⠂fichas",
+        "id": "1220862536023543818",
+        "arquivo": "1220826115296202875_canal_1220862536023543818_📁⠂fichas.jsonl",
+        "novas_mensagens": 33,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864819285201087",
+      "nome": "🌅⠂pântano︲nadder",
+      "tipo": "text",
+      "categoria": "『Territórios do Sul』",
+      "categoria_id": "1220865234844258455",
+      "posicao": 33,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌅⠂pântano︲nadder",
+        "id": "1220864819285201087",
+        "arquivo": "1220826115296202875_canal_1220864819285201087_🌅⠂pântano︲nadder.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863961793167446",
+      "nome": "🌅⠂rio︲synor",
+      "tipo": "text",
+      "categoria": "『Territórios do Sul』",
+      "categoria_id": "1220865234844258455",
+      "posicao": 31,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌅⠂rio︲synor",
+        "id": "1220863961793167446",
+        "arquivo": "1220826115296202875_canal_1220863961793167446_🌅⠂rio︲synor.jsonl",
+        "novas_mensagens": 44,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1588664557138747413",
+      "nome": "rules",
+      "tipo": "text",
+      "categoria": null,
+      "categoria_id": null,
+      "posicao": 0,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "send_messages"
+          ]
+        }
+      ],
+      "exportacao": {
+        "canal": "rules",
+        "id": "1588664557138747413",
+        "arquivo": "1220826115296202875_canal_1588664557138747413_rules.jsonl",
+        "novas_mensagens": 0,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1389281765671305378",
+      "nome": "🗑⠂lixeira",
+      "tipo": "text",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 12,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🗑⠂lixeira",
+        "id": "1389281765671305378",
+        "arquivo": "1220826115296202875_canal_1389281765671305378_🗑⠂lixeira.jsonl",
+        "novas_mensagens": 1,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863273302229033",
+      "nome": "🌲⠂floresta︲morke",
+      "tipo": "text",
+      "categoria": "『Territórios Centrais』",
+      "categoria_id": "1220865467296780298",
+      "posicao": 54,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌲⠂floresta︲morke",
+        "id": "1220863273302229033",
+        "arquivo": "1220826115296202875_canal_1220863273302229033_🌲⠂floresta︲morke.jsonl",
+        "novas_mensagens": 50,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864670651650070",
+      "nome": "🌅⠂pântano︲verlaaf",
+      "tipo": "text",
+      "categoria": "『Territórios Centrais』",
+      "categoria_id": "1220865467296780298",
+      "posicao": 58,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌅⠂pântano︲verlaaf",
+        "id": "1220864670651650070",
+        "arquivo": "1220826115296202875_canal_1220864670651650070_🌅⠂pântano︲verlaaf.jsonl",
+        "novas_mensagens": 85,
+        "status": "concluido"
+      },
+      "threads": [
+        {
+          "canal": "Caverna Oryu",
+          "id": "1462208628047089674",
+          "arquivo": "1220826115296202875_thread_1462208628047089674_Caverna Oryu.jsonl",
+          "novas_mensagens": 1,
+          "status": "concluido"
+        }
+      ]
+    },
+    {
+      "id": "1442163021823869040",
+      "nome": "🏴‍☠️⠂ilhabela",
+      "tipo": "text",
+      "categoria": "『Maariz』",
+      "categoria_id": "1220865558904307803",
+      "posicao": 60,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏴‍☠️⠂ilhabela",
+        "id": "1442163021823869040",
+        "arquivo": "1220826115296202875_canal_1442163021823869040_🏴‍☠️⠂ilhabela.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863938766569472",
+      "nome": "🌅⠂rio︲real",
+      "tipo": "text",
+      "categoria": "『Territórios do Leste』",
+      "categoria_id": "1220865282365587556",
+      "posicao": 38,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌅⠂rio︲real",
+        "id": "1220863938766569472",
+        "arquivo": "1220826115296202875_canal_1220863938766569472_🌅⠂rio︲real.jsonl",
+        "novas_mensagens": 7,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863665767583845",
+      "nome": "🏰⠂reino︲de︲avalon",
+      "tipo": "text",
+      "categoria": "『Outros Territórios』",
+      "categoria_id": "1220867024088076429",
+      "posicao": 69,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏰⠂reino︲de︲avalon",
+        "id": "1220863665767583845",
+        "arquivo": "1220826115296202875_canal_1220863665767583845_🏰⠂reino︲de︲avalon.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863813201432747",
+      "nome": "🌅⠂lago︲ged",
+      "tipo": "text",
+      "categoria": "『Territórios do Sul』",
+      "categoria_id": "1220865234844258455",
+      "posicao": 29,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌅⠂lago︲ged",
+        "id": "1220863813201432747",
+        "arquivo": "1220826115296202875_canal_1220863813201432747_🌅⠂lago︲ged.jsonl",
+        "novas_mensagens": 694,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863244730630145",
+      "nome": "🛕⠂templo︲yak",
+      "tipo": "text",
+      "categoria": "『Territórios do Norte』",
+      "categoria_id": "1220864977510858754",
+      "posicao": 20,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🛕⠂templo︲yak",
+        "id": "1220863244730630145",
+        "arquivo": "1220826115296202875_canal_1220863244730630145_🛕⠂templo︲yak.jsonl",
+        "novas_mensagens": 15,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864371400642650",
+      "nome": "🌅⠂rio︲úrdrio",
+      "tipo": "text",
+      "categoria": "『Territórios Centrais』",
+      "categoria_id": "1220865467296780298",
+      "posicao": 57,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌅⠂rio︲úrdrio",
+        "id": "1220864371400642650",
+        "arquivo": "1220826115296202875_canal_1220864371400642650_🌅⠂rio︲úrdrio.jsonl",
+        "novas_mensagens": 10,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864484084678687",
+      "nome": "👑⠂cidade︲de︲nagdaar",
+      "tipo": "text",
+      "categoria": "『Territórios do Oeste』",
+      "categoria_id": "1220865304490545262",
+      "posicao": 47,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "👑⠂cidade︲de︲nagdaar",
+        "id": "1220864484084678687",
+        "arquivo": "1220826115296202875_canal_1220864484084678687_👑⠂cidade︲de︲nagdaar.jsonl",
+        "novas_mensagens": 595,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864751819558952",
+      "nome": "🌞⠂yettus",
+      "tipo": "text",
+      "categoria": "『Territórios do Leste』",
+      "categoria_id": "1220865282365587556",
+      "posicao": 45,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌞⠂yettus",
+        "id": "1220864751819558952",
+        "arquivo": "1220826115296202875_canal_1220864751819558952_🌞⠂yettus.jsonl",
+        "novas_mensagens": 12,
+        "status": "concluido"
+      },
+      "threads": [
+        {
+          "canal": "Caverna do Vale de Sobek",
+          "id": "1462209706641854614",
+          "arquivo": "1220826115296202875_thread_1462209706641854614_Caverna do Vale de Sobek.jsonl",
+          "novas_mensagens": 1,
+          "status": "concluido"
+        }
+      ]
+    },
+    {
+      "id": "1220862589077159957",
+      "nome": "🧙‍♂️⠂raças︲e︲classes",
+      "tipo": "text",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 4,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🧙‍♂️⠂raças︲e︲classes",
+        "id": "1220862589077159957",
+        "arquivo": "1220826115296202875_canal_1220862589077159957_🧙‍♂️⠂raças︲e︲classes.jsonl",
+        "novas_mensagens": 4,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220862812616654991",
+      "nome": "🌎⠂mapa",
+      "tipo": "text",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 7,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌎⠂mapa",
+        "id": "1220862812616654991",
+        "arquivo": "1220826115296202875_canal_1220862812616654991_🌎⠂mapa.jsonl",
+        "novas_mensagens": 4,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863776300077147",
+      "nome": "🌅⠂intercessão︲dos︲rios",
+      "tipo": "text",
+      "categoria": "『Territórios Centrais』",
+      "categoria_id": "1220865467296780298",
+      "posicao": 55,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌅⠂intercessão︲dos︲rios",
+        "id": "1220863776300077147",
+        "arquivo": "1220826115296202875_canal_1220863776300077147_🌅⠂intercessão︲dos︲rios.jsonl",
+        "novas_mensagens": 4,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863536494940311",
+      "nome": "⛓⠂destemor",
+      "tipo": "text",
+      "categoria": "『Territórios do Sul』",
+      "categoria_id": "1220865234844258455",
+      "posicao": 27,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "⛓⠂destemor",
+        "id": "1220863536494940311",
+        "arquivo": "1220826115296202875_canal_1220863536494940311_⛓⠂destemor.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1442163182876495882",
+      "nome": "🏴‍☠️⠂barba︲douro",
+      "tipo": "text",
+      "categoria": "『Maariz』",
+      "categoria_id": "1220865558904307803",
+      "posicao": 66,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏴‍☠️⠂barba︲douro",
+        "id": "1442163182876495882",
+        "arquivo": "1220826115296202875_canal_1442163182876495882_🏴‍☠️⠂barba︲douro.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864781142200390",
+      "nome": "🧊⠂koold",
+      "tipo": "text",
+      "categoria": "『Territórios do Norte』",
+      "categoria_id": "1220864977510858754",
+      "posicao": 16,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🧊⠂koold",
+        "id": "1220864781142200390",
+        "arquivo": "1220826115296202875_canal_1220864781142200390_🧊⠂koold.jsonl",
+        "novas_mensagens": 1787,
+        "status": "concluido"
+      },
+      "threads": [
+        {
+          "canal": "Reserva de Cambehy",
+          "id": "1462209875743477781",
+          "arquivo": "1220826115296202875_thread_1462209875743477781_Reserva de Cambehy.jsonl",
+          "novas_mensagens": 12,
+          "status": "concluido"
+        },
+        {
+          "canal": "Andens Spids",
+          "id": "1389353492573061284",
+          "arquivo": "1220826115296202875_thread_1389353492573061284_Andens Spids.jsonl",
+          "novas_mensagens": 34,
+          "status": "concluido"
+        }
+      ]
+    },
+    {
+      "id": "1220863203609804872",
+      "nome": "👑⠂cidade︲de︲flerin",
+      "tipo": "text",
+      "categoria": "『Territórios do Leste』",
+      "categoria_id": "1220865282365587556",
+      "posicao": 37,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "👑⠂cidade︲de︲flerin",
+        "id": "1220863203609804872",
+        "arquivo": "1220826115296202875_canal_1220863203609804872_👑⠂cidade︲de︲flerin.jsonl",
+        "novas_mensagens": 12,
+        "status": "concluido"
+      },
+      "threads": [
+        {
+          "canal": "Zigurate de Arenito",
+          "id": "1389446754121814106",
+          "arquivo": "1220826115296202875_thread_1389446754121814106_Zigurate de Arenito.jsonl",
+          "novas_mensagens": 3,
+          "status": "concluido"
+        }
+      ]
+    },
+    {
+      "id": "1532208831441014944",
+      "nome": "🌊⠂pântano︲aqueron",
+      "tipo": "text",
+      "categoria": "『Territórios Divinos』",
+      "categoria_id": "1220865796130209893",
+      "posicao": 74,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        }
+      ],
+      "exportacao": {
+        "canal": "🌊⠂pântano︲aqueron",
+        "id": "1532208831441014944",
+        "arquivo": "1220826115296202875_canal_1532208831441014944_🌊⠂pântano︲aqueron.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863314796609667",
+      "nome": "⛓⠂armada︲de︲merlim",
+      "tipo": "text",
+      "categoria": "『Outros Territórios』",
+      "categoria_id": "1220867024088076429",
+      "posicao": 70,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "⛓⠂armada︲de︲merlim",
+        "id": "1220863314796609667",
+        "arquivo": "1220826115296202875_canal_1220863314796609667_⛓⠂armada︲de︲merlim.jsonl",
+        "novas_mensagens": 18,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220862613823426691",
+      "nome": "🔺⠂anúncios",
+      "tipo": "text",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 1,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🔺⠂anúncios",
+        "id": "1220862613823426691",
+        "arquivo": "1220826115296202875_canal_1220862613823426691_🔺⠂anúncios.jsonl",
+        "novas_mensagens": 9,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863741210656858",
+      "nome": "🌲⠂floresta︲kartoffel",
+      "tipo": "text",
+      "categoria": "『Territórios do Norte』",
+      "categoria_id": "1220864977510858754",
+      "posicao": 22,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌲⠂floresta︲kartoffel",
+        "id": "1220863741210656858",
+        "arquivo": "1220826115296202875_canal_1220863741210656858_🌲⠂floresta︲kartoffel.jsonl",
+        "novas_mensagens": 178,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1532210099840487534",
+      "nome": "🥩⠂desfiladeiro︲putrefato",
+      "tipo": "text",
+      "categoria": "『Territórios Divinos』",
+      "categoria_id": "1220865796130209893",
+      "posicao": 75,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        }
+      ],
+      "exportacao": {
+        "canal": "🥩⠂desfiladeiro︲putrefato",
+        "id": "1532210099840487534",
+        "arquivo": "1220826115296202875_canal_1532210099840487534_🥩⠂desfiladeiro︲putrefato.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220868026300239945",
+      "nome": "🏠⠂juttok",
+      "tipo": "text",
+      "categoria": "『Territórios do Norte』",
+      "categoria_id": "1220864977510858754",
+      "posicao": 19,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏠⠂juttok",
+        "id": "1220868026300239945",
+        "arquivo": "1220826115296202875_canal_1220868026300239945_🏠⠂juttok.jsonl",
+        "novas_mensagens": 7631,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1443007746919366758",
+      "nome": "🏠⠂barvyl",
+      "tipo": "text",
+      "categoria": "『Territórios do Oeste』",
+      "categoria_id": "1220865304490545262",
+      "posicao": 52,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏠⠂barvyl",
+        "id": "1443007746919366758",
+        "arquivo": "1220826115296202875_canal_1443007746919366758_🏠⠂barvyl.jsonl",
+        "novas_mensagens": 920,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864279675146280",
+      "nome": "🌄⠂montainezz",
+      "tipo": "text",
+      "categoria": "『Territórios do Norte』",
+      "categoria_id": "1220864977510858754",
+      "posicao": 15,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌄⠂montainezz",
+        "id": "1220864279675146280",
+        "arquivo": "1220826115296202875_canal_1220864279675146280_🌄⠂montainezz.jsonl",
+        "novas_mensagens": 411,
+        "status": "concluido"
+      },
+      "threads": [
+        {
+          "canal": "Academia do Norte",
+          "id": "1389422675335577670",
+          "arquivo": "1220826115296202875_thread_1389422675335577670_Academia do Norte.jsonl",
+          "novas_mensagens": 734,
+          "status": "concluido"
+        }
+      ]
+    },
+    {
+      "id": "1388942944610025472",
+      "nome": "🤖⠂comandos",
+      "tipo": "text",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 10,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🤖⠂comandos",
+        "id": "1388942944610025472",
+        "arquivo": "1220826115296202875_canal_1388942944610025472_🤖⠂comandos.jsonl",
+        "novas_mensagens": 334,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863908160733296",
+      "nome": "⛺⠂campos︲verderinos",
+      "tipo": "text",
+      "categoria": "『Territórios Centrais』",
+      "categoria_id": "1220865467296780298",
+      "posicao": 56,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "⛺⠂campos︲verderinos",
+        "id": "1220863908160733296",
+        "arquivo": "1220826115296202875_canal_1220863908160733296_⛺⠂campos︲verderinos.jsonl",
+        "novas_mensagens": 185,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863835922108537",
+      "nome": "🌊⠂mar︲venstre",
+      "tipo": "text",
+      "categoria": "『Territórios do Oeste』",
+      "categoria_id": "1220865304490545262",
+      "posicao": 50,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌊⠂mar︲venstre",
+        "id": "1220863835922108537",
+        "arquivo": "1220826115296202875_canal_1220863835922108537_🌊⠂mar︲venstre.jsonl",
+        "novas_mensagens": 1241,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864590640971798",
+      "nome": "👑⠂cidade︲de︲jord",
+      "tipo": "text",
+      "categoria": "『Territórios do Sul』",
+      "categoria_id": "1220865234844258455",
+      "posicao": 26,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "👑⠂cidade︲de︲jord",
+        "id": "1220864590640971798",
+        "arquivo": "1220826115296202875_canal_1220864590640971798_👑⠂cidade︲de︲jord.jsonl",
+        "novas_mensagens": 841,
+        "status": "concluido"
+      },
+      "threads": [
+        {
+          "canal": "Castelo do Crepúsculo",
+          "id": "1389074482546610268",
+          "arquivo": "1220826115296202875_thread_1389074482546610268_Castelo do Crepúsculo.jsonl",
+          "novas_mensagens": 63,
+          "status": "concluido"
+        }
+      ]
+    },
+    {
+      "id": "1220864307143770122",
+      "nome": "⛺⠂campos︲malditos",
+      "tipo": "text",
+      "categoria": "『Territórios do Leste』",
+      "categoria_id": "1220865282365587556",
+      "posicao": 41,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "⛺⠂campos︲malditos",
+        "id": "1220864307143770122",
+        "arquivo": "1220826115296202875_canal_1220864307143770122_⛺⠂campos︲malditos.jsonl",
+        "novas_mensagens": 24,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864201925591241",
+      "nome": "⚓⠂karamarraw",
+      "tipo": "text",
+      "categoria": "『Territórios do Sul』",
+      "categoria_id": "1220865234844258455",
+      "posicao": 35,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "⚓⠂karamarraw",
+        "id": "1220864201925591241",
+        "arquivo": "1220826115296202875_canal_1220864201925591241_⚓⠂karamarraw.jsonl",
+        "novas_mensagens": 231,
+        "status": "concluido"
+      },
+      "threads": [
+        {
+          "canal": "Reserva de Pedra-Luna",
+          "id": "1462210237481357413",
+          "arquivo": "1220826115296202875_thread_1462210237481357413_Reserva de Pedra-Luna.jsonl",
+          "novas_mensagens": 1,
+          "status": "concluido"
+        }
+      ]
+    },
+    {
+      "id": "1442163134814224495",
+      "nome": "🏴‍☠️⠂bahabas",
+      "tipo": "text",
+      "categoria": "『Maariz』",
+      "categoria_id": "1220865558904307803",
+      "posicao": 65,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏴‍☠️⠂bahabas",
+        "id": "1442163134814224495",
+        "arquivo": "1220826115296202875_canal_1442163134814224495_🏴‍☠️⠂bahabas.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864724367839382",
+      "nome": "🏠⠂villaes",
+      "tipo": "text",
+      "categoria": "『Territórios do Leste』",
+      "categoria_id": "1220865282365587556",
+      "posicao": 44,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏠⠂villaes",
+        "id": "1220864724367839382",
+        "arquivo": "1220826115296202875_canal_1220864724367839382_🏠⠂villaes.jsonl",
+        "novas_mensagens": 190,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864162322972743",
+      "nome": "🏠⠂geerd",
+      "tipo": "text",
+      "categoria": "『Territórios do Norte』",
+      "categoria_id": "1220864977510858754",
+      "posicao": 18,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏠⠂geerd",
+        "id": "1220864162322972743",
+        "arquivo": "1220826115296202875_canal_1220864162322972743_🏠⠂geerd.jsonl",
+        "novas_mensagens": 2925,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1442163047115391129",
+      "nome": "🏴‍☠️⠂norona",
+      "tipo": "text",
+      "categoria": "『Maariz』",
+      "categoria_id": "1220865558904307803",
+      "posicao": 59,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏴‍☠️⠂norona",
+        "id": "1442163047115391129",
+        "arquivo": "1220826115296202875_canal_1442163047115391129_🏴‍☠️⠂norona.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863701628751972",
+      "nome": "⛺⠂ilha︲merkelig",
+      "tipo": "text",
+      "categoria": "『Territórios do Sul』",
+      "categoria_id": "1220865234844258455",
+      "posicao": 28,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "⛺⠂ilha︲merkelig",
+        "id": "1220863701628751972",
+        "arquivo": "1220826115296202875_canal_1220863701628751972_⛺⠂ilha︲merkelig.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864691216187463",
+      "nome": "🏠⠂suttbahr",
+      "tipo": "text",
+      "categoria": "『Territórios do Norte』",
+      "categoria_id": "1220864977510858754",
+      "posicao": 24,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏠⠂suttbahr",
+        "id": "1220864691216187463",
+        "arquivo": "1220826115296202875_canal_1220864691216187463_🏠⠂suttbahr.jsonl",
+        "novas_mensagens": 202,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863872433651824",
+      "nome": "⛺⠂campos︲sussurrantes",
+      "tipo": "text",
+      "categoria": "『Territórios do Oeste』",
+      "categoria_id": "1220865304490545262",
+      "posicao": 51,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "⛺⠂campos︲sussurrantes",
+        "id": "1220863872433651824",
+        "arquivo": "1220826115296202875_canal_1220863872433651824_⛺⠂campos︲sussurrantes.jsonl",
+        "novas_mensagens": 1,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1389668893974466560",
+      "nome": "🎲⠂perícias",
+      "tipo": "text",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 5,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🎲⠂perícias",
+        "id": "1389668893974466560",
+        "arquivo": "1220826115296202875_canal_1389668893974466560_🎲⠂perícias.jsonl",
+        "novas_mensagens": 3,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1441059599716188231",
+      "nome": "📡⠂sistemas",
+      "tipo": "forum",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 9,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "📡⠂sistemas",
+        "status": "erro",
+        "erro": "AttributeError(\"'ForumChannel' object has no attribute 'history'\")"
+      },
+      "threads": [
+        {
+          "canal": "RPGFundos",
+          "id": "1578175553972867142",
+          "arquivo": "1220826115296202875_thread_1578175553972867142_RPGFundos.jsonl",
+          "novas_mensagens": 3,
+          "status": "concluido"
+        },
+        {
+          "canal": ":shield: UPDATE: O \"Caminho da Maestria\" – Novo Sistema de Ranks!",
+          "id": "1454845568965677177",
+          "arquivo": "1220826115296202875_thread_1454845568965677177__shield_ UPDATE_ O _Caminho da Maestria_ – Novo Sistema de Ranks!.jsonl",
+          "novas_mensagens": 12,
+          "status": "concluido"
+        },
+        {
+          "canal": "Sistema de Aprendizado de Habilidades",
+          "id": "1571695373708296362",
+          "arquivo": "1220826115296202875_thread_1571695373708296362_Sistema de Aprendizado de Habilidades.jsonl",
+          "novas_mensagens": 9,
+          "status": "concluido"
+        },
+        {
+          "canal": "S.E.P ( Sistema de Escalas de Poder. )",
+          "id": "1443647630818414723",
+          "arquivo": "1220826115296202875_thread_1443647630818414723_S.E.P ( Sistema de Escalas de Poder. ).jsonl",
+          "novas_mensagens": 9,
+          "status": "concluido"
+        },
+        {
+          "canal": "ARQUIVOS DE RANK:",
+          "id": "1454850769441521768",
+          "arquivo": "1220826115296202875_thread_1454850769441521768_ARQUIVOS DE RANK_.jsonl",
+          "novas_mensagens": 37,
+          "status": "concluido"
+        },
+        {
+          "canal": "Sistema de Cenas",
+          "id": "1441060469216514228",
+          "arquivo": "1220826115296202875_thread_1441060469216514228_Sistema de Cenas.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        }
+      ]
+    },
+    {
+      "id": "1220863921926307860",
+      "nome": "🏠⠂okse",
+      "tipo": "text",
+      "categoria": "『Territórios do Sul』",
+      "categoria_id": "1220865234844258455",
+      "posicao": 30,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏠⠂okse",
+        "id": "1220863921926307860",
+        "arquivo": "1220826115296202875_canal_1220863921926307860_🏠⠂okse.jsonl",
+        "novas_mensagens": 156,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863432123748352",
+      "nome": "🗼⠂muzaloth",
+      "tipo": "text",
+      "categoria": "『Territórios do Norte』",
+      "categoria_id": "1220864977510858754",
+      "posicao": 17,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🗼⠂muzaloth",
+        "id": "1220863432123748352",
+        "arquivo": "1220826115296202875_canal_1220863432123748352_🗼⠂muzaloth.jsonl",
+        "novas_mensagens": 258,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1463740669070803096",
+      "nome": "🏠⠂hyjnottir",
+      "tipo": "text",
+      "categoria": "『Territórios do Oeste』",
+      "categoria_id": "1220865304490545262",
+      "posicao": 48,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏠⠂hyjnottir",
+        "id": "1463740669070803096",
+        "arquivo": "1220826115296202875_canal_1463740669070803096_🏠⠂hyjnottir.jsonl",
+        "novas_mensagens": 162,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864432230498425",
+      "nome": "🏠⠂vertaeg",
+      "tipo": "text",
+      "categoria": "『Territórios do Leste』",
+      "categoria_id": "1220865282365587556",
+      "posicao": 42,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏠⠂vertaeg",
+        "id": "1220864432230498425",
+        "arquivo": "1220826115296202875_canal_1220864432230498425_🏠⠂vertaeg.jsonl",
+        "novas_mensagens": 64,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1442163069173371006",
+      "nome": "🏴‍☠️⠂sancarib",
+      "tipo": "text",
+      "categoria": "『Maariz』",
+      "categoria_id": "1220865558904307803",
+      "posicao": 62,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏴‍☠️⠂sancarib",
+        "id": "1442163069173371006",
+        "arquivo": "1220826115296202875_canal_1442163069173371006_🏴‍☠️⠂sancarib.jsonl",
+        "novas_mensagens": 3,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1532203974281662637",
+      "nome": "🧂⠂ruínas︲de︲sal",
+      "tipo": "text",
+      "categoria": "『Territórios Divinos』",
+      "categoria_id": "1220865796130209893",
+      "posicao": 73,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": ".",
+          "alvo_id": "1452835262899159192",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🧂⠂ruínas︲de︲sal",
+        "id": "1532203974281662637",
+        "arquivo": "1220826115296202875_canal_1532203974281662637_🧂⠂ruínas︲de︲sal.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864228924325980",
+      "nome": "📖⠂missões",
+      "tipo": "text",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 8,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "📖⠂missões",
+        "id": "1220864228924325980",
+        "arquivo": "1220826115296202875_canal_1220864228924325980_📖⠂missões.jsonl",
+        "novas_mensagens": 58,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864624837263380",
+      "nome": "🏠⠂hjam",
+      "tipo": "text",
+      "categoria": "『Territórios do Leste』",
+      "categoria_id": "1220865282365587556",
+      "posicao": 43,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏠⠂hjam",
+        "id": "1220864624837263380",
+        "arquivo": "1220826115296202875_canal_1220864624837263380_🏠⠂hjam.jsonl",
+        "novas_mensagens": 10,
+        "status": "concluido"
+      },
+      "threads": [
+        {
+          "canal": "Hjam: O Confronto no Vazio. (Escondeirijo de Killyan.)",
+          "id": "1443654671490089194",
+          "arquivo": "1220826115296202875_thread_1443654671490089194_Hjam_ O Confronto no Vazio. (Escondeirijo de Killyan.).jsonl",
+          "novas_mensagens": 73,
+          "status": "concluido"
+        }
+      ]
+    },
+    {
+      "id": "1439753428053004358",
+      "nome": "pra-guardar-as-coisa",
+      "tipo": "text",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 13,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        }
+      ],
+      "exportacao": {
+        "canal": "pra-guardar-as-coisa",
+        "id": "1439753428053004358",
+        "arquivo": "1220826115296202875_canal_1439753428053004358_pra-guardar-as-coisa.jsonl",
+        "novas_mensagens": 7,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1532210654373478492",
+      "nome": "📜⠂sepulcrário︲coriáceo",
+      "tipo": "text",
+      "categoria": "『Territórios Divinos』",
+      "categoria_id": "1220865796130209893",
+      "posicao": 76,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        }
+      ],
+      "exportacao": {
+        "canal": "📜⠂sepulcrário︲coriáceo",
+        "id": "1532210654373478492",
+        "arquivo": "1220826115296202875_canal_1532210654373478492_📜⠂sepulcrário︲coriáceo.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864858640351242",
+      "nome": "🌲⠂floresta︲gron",
+      "tipo": "text",
+      "categoria": "『Territórios do Sul』",
+      "categoria_id": "1220865234844258455",
+      "posicao": 34,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌲⠂floresta︲gron",
+        "id": "1220864858640351242",
+        "arquivo": "1220826115296202875_canal_1220864858640351242_🌲⠂floresta︲gron.jsonl",
+        "novas_mensagens": 646,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864144979525742",
+      "nome": "⚔⠂arena︲chronyth",
+      "tipo": "text",
+      "categoria": "『Territórios do Norte』",
+      "categoria_id": "1220864977510858754",
+      "posicao": 25,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "⚔⠂arena︲chronyth",
+        "id": "1220864144979525742",
+        "arquivo": "1220826115296202875_canal_1220864144979525742_⚔⠂arena︲chronyth.jsonl",
+        "novas_mensagens": 8,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1452141964244942900",
+      "nome": "👥⠂tupperbox︲bot",
+      "tipo": "text",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 11,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "👥⠂tupperbox︲bot",
+        "id": "1452141964244942900",
+        "arquivo": "1220826115296202875_canal_1452141964244942900_👥⠂tupperbox︲bot.jsonl",
+        "novas_mensagens": 290,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1442164629387218984",
+      "nome": "🏴‍☠️⠂golfo︲de︲davy",
+      "tipo": "text",
+      "categoria": "『Maariz』",
+      "categoria_id": "1220865558904307803",
+      "posicao": 67,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏴‍☠️⠂golfo︲de︲davy",
+        "id": "1442164629387218984",
+        "arquivo": "1220826115296202875_canal_1442164629387218984_🏴‍☠️⠂golfo︲de︲davy.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1532207263245275136",
+      "nome": "🏛️⠂a︲necrópole",
+      "tipo": "text",
+      "categoria": "『Territórios Divinos』",
+      "categoria_id": "1220865796130209893",
+      "posicao": 72,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        }
+      ],
+      "exportacao": {
+        "canal": "🏛️⠂a︲necrópole",
+        "id": "1532207263245275136",
+        "arquivo": "1220826115296202875_canal_1532207263245275136_🏛️⠂a︲necrópole.jsonl",
+        "novas_mensagens": 8,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864076738068642",
+      "nome": "🌲⠂floresta︲brottus",
+      "tipo": "text",
+      "categoria": "『Territórios do Norte』",
+      "categoria_id": "1220864977510858754",
+      "posicao": 23,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌲⠂floresta︲brottus",
+        "id": "1220864076738068642",
+        "arquivo": "1220826115296202875_canal_1220864076738068642_🌲⠂floresta︲brottus.jsonl",
+        "novas_mensagens": 30,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220864017048928378",
+      "nome": "🌅⠂pântano︲palusfor",
+      "tipo": "text",
+      "categoria": "『Territórios do Leste』",
+      "categoria_id": "1220865282365587556",
+      "posicao": 40,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌅⠂pântano︲palusfor",
+        "id": "1220864017048928378",
+        "arquivo": "1220826115296202875_canal_1220864017048928378_🌅⠂pântano︲palusfor.jsonl",
+        "novas_mensagens": 1190,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863570015813792",
+      "nome": "🏴‍☠️⠂libertalia",
+      "tipo": "text",
+      "categoria": "『Outros Territórios』",
+      "categoria_id": "1220867024088076429",
+      "posicao": 68,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏴‍☠️⠂libertalia",
+        "id": "1220863570015813792",
+        "arquivo": "1220826115296202875_canal_1220863570015813792_🏴‍☠️⠂libertalia.jsonl",
+        "novas_mensagens": 959,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220826115787063378",
+      "nome": "🕎⠂chat︲dos︲novatos",
+      "tipo": "text",
+      "categoria": "──────▸⎾Off RP⏌◂───────",
+      "categoria_id": "1220826115787063377",
+      "posicao": 0,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "create_instant_invite",
+            "add_reactions",
+            "read_messages",
+            "send_messages",
+            "send_tts_messages",
+            "embed_links",
+            "attach_files",
+            "read_message_history",
+            "mention_everyone",
+            "external_emojis",
+            "use_application_commands",
+            "external_stickers",
+            "send_messages_in_threads",
+            "use_embedded_activities",
+            "send_voice_messages",
+            "use_external_apps",
+            "pin_messages"
+          ],
+          "negadas": [
+            "manage_channels",
+            "manage_messages",
+            "manage_roles",
+            "manage_webhooks",
+            "manage_threads",
+            "create_public_threads",
+            "create_private_threads",
+            "send_polls",
+            "bypass_slowmode"
+          ]
+        }
+      ],
+      "exportacao": {
+        "canal": "🕎⠂chat︲dos︲novatos",
+        "id": "1220826115787063378",
+        "arquivo": "1220826115296202875_canal_1220826115787063378_🕎⠂chat︲dos︲novatos.jsonl",
+        "novas_mensagens": 3836,
+        "status": "concluido"
+      },
+      "threads": [
+        {
+          "canal": "O que é isso?",
+          "id": "1388556454176231555",
+          "arquivo": "1220826115296202875_thread_1388556454176231555_O que é isso_.jsonl",
+          "novas_mensagens": 4,
+          "status": "concluido"
+        },
+        {
+          "canal": "Esse bagulho aqui.",
+          "id": "1389072364603441263",
+          "arquivo": "1220826115296202875_thread_1389072364603441263_Esse bagulho aqui..jsonl",
+          "novas_mensagens": 0,
+          "status": "concluido"
+        }
+      ]
+    },
+    {
+      "id": "1388999808966201464",
+      "nome": "🌊⠂mar︲hojre",
+      "tipo": "text",
+      "categoria": "『Territórios do Leste』",
+      "categoria_id": "1220865282365587556",
+      "posicao": 46,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌊⠂mar︲hojre",
+        "id": "1388999808966201464",
+        "arquivo": "1220826115296202875_canal_1388999808966201464_🌊⠂mar︲hojre.jsonl",
+        "novas_mensagens": 525,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1442163092350963772",
+      "nome": "🏴‍☠️⠂sodom",
+      "tipo": "text",
+      "categoria": "『Maariz』",
+      "categoria_id": "1220865558904307803",
+      "posicao": 63,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏴‍☠️⠂sodom",
+        "id": "1442163092350963772",
+        "arquivo": "1220826115296202875_canal_1442163092350963772_🏴‍☠️⠂sodom.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1442162993734615164",
+      "nome": "🏴‍☠️⠂tortuga",
+      "tipo": "text",
+      "categoria": "『Maariz』",
+      "categoria_id": "1220865558904307803",
+      "posicao": 61,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🏴‍☠️⠂tortuga",
+        "id": "1442162993734615164",
+        "arquivo": "1220826115296202875_canal_1442162993734615164_🏴‍☠️⠂tortuga.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1220863985604100097",
+      "nome": "🌅⠂rio︲kejne",
+      "tipo": "text",
+      "categoria": "『Territórios do Leste』",
+      "categoria_id": "1220865282365587556",
+      "posicao": 39,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "🌅⠂rio︲kejne",
+        "id": "1220863985604100097",
+        "arquivo": "1220826115296202875_canal_1220863985604100097_🌅⠂rio︲kejne.jsonl",
+        "novas_mensagens": 5,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1442915028075548744",
+      "nome": "⛓⠂calabouço︲motry",
+      "tipo": "text",
+      "categoria": "『Territórios do Sul』",
+      "categoria_id": "1220865234844258455",
+      "posicao": 36,
+      "descricao": null,
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        },
+        {
+          "alvo": "Player",
+          "alvo_id": "1389296438843801764",
+          "tipo": "cargo",
+          "permitidas": [
+            "read_messages"
+          ],
+          "negadas": []
+        }
+      ],
+      "exportacao": {
+        "canal": "⛓⠂calabouço︲motry",
+        "id": "1442915028075548744",
+        "arquivo": "1220826115296202875_canal_1442915028075548744_⛓⠂calabouço︲motry.jsonl",
+        "novas_mensagens": 230,
+        "status": "concluido"
+      },
+      "threads": []
+    },
+    {
+      "id": "1532211343367602338",
+      "nome": "⚙️⠂vermículo",
+      "tipo": "text",
+      "categoria": "『Territórios Divinos』",
+      "categoria_id": "1220865796130209893",
+      "posicao": 77,
+      "descricao": "O Vermículo é o pesadelo industrial do Submundo — uma usina arcaica e biomecânica onde ocorre a moagem e o apagamento das almas que fracassaram. Uma fundição colossal cruzada por chaminés tortas que cospem fuligem vermelha e tubulações metálicas flexíveis que se contorcem como intestinos de ferro. O ar é denso, abafado e tomado pelo cheiro de ferrugem, graxa sintética e ozônio.\n\n⚠️ Avisos:\n▪ Guerra de Guerrilha: Muita cobertura pesada para combates de curta e média distância.\n▪ O Descarte de Morke: Cair nas esteiras da borda resulta em queda livre no Abismo e apagamento instantâneo da alma.\n▪ Conecta-se ao <#1532210654373478492>  a Leste; em todas as outras direções, desfaz-se sobre o precipício infinito.",
+      "permissoes": [
+        {
+          "alvo": "@everyone",
+          "alvo_id": "1220826115296202875",
+          "tipo": "cargo",
+          "permitidas": [],
+          "negadas": [
+            "read_messages"
+          ]
+        }
+      ],
+      "exportacao": {
+        "canal": "⚙️⠂vermículo",
+        "id": "1532211343367602338",
+        "arquivo": "1220826115296202875_canal_1532211343367602338_⚙️⠂vermículo.jsonl",
+        "novas_mensagens": 2,
+        "status": "concluido"
+      },
+      "threads": []
+    }
+  ]
+}

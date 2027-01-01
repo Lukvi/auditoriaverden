@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1531846281805435043",
+    "canal_id": "1220862536023543818",
+    "autor": "kyooooh_",
+    "autor_id": "610972571411808268",
+    "bot": false,
+    "conteudo": "https://lukvi.github.io/GeradorDeFichasVerdenRPG/",
+    "data": "2026-07-29T02:10:13.910000+00:00",
+    "editada_em": null,
+    "fixada": true,
+    "anexos": [],
+    "embeds": [],
+    "responde_a": null,
+    "reacoes": [],
+    "stickers": []
+  },
+  {
+    "id": "1388632959170646147",
+    "canal_id": "1220862536023543818",
+    "autor": "kyooooh_",
+    "autor_id": "610972571411808268",
+    "bot": false,
+    "conteudo": "Editem o documento no Word, Docs ou sei lá e enviem aqui nesse chat.",
+    "data": "2025-06-28T21:31:37.019000+00:00",
+    "editada_em": "2025-06-30T22:48:05.760000+00:00",
+    "fixada": true,
+    "anexos": [
+      {
+        "nome": "Ficha_de_Personagem_-_Verden_Af.docx",
+        "url": "https://cdn.discordapp.com/attachments/1220862536023543818/1388632958935502848/Ficha_de_Personagem_-_Verden_Af.docx?ex=6b396cb8&is=6b381b38&hm=2b58f4c4152a13a0f7c769f1cb3e19c52d53cbccb148bb621b3431ecf07b3aec&",
+        "tipo": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "tamanho": 806630
+      }
+    ],
+    "embeds": [],
+    "responde_a": null,
+    "reacoes": [],
+    "stickers": []
+  }
+]

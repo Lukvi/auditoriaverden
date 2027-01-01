@@ -1,0 +1,25 @@
+[
+  {
+    "id": "1440822089660629112",
+    "canal_id": "1220862589077159957",
+    "autor": "kyooooh_",
+    "autor_id": "610972571411808268",
+    "bot": false,
+    "conteudo": "",
+    "data": "2025-11-19T21:52:35.355000+00:00",
+    "editada_em": null,
+    "fixada": true,
+    "anexos": [
+      {
+        "nome": "Enciclopedia_das_Racas_e_Classes.pdf",
+        "url": "https://cdn.discordapp.com/attachments/1220862589077159957/1440822089295859743/Enciclopedia_das_Racas_e_Classes.pdf?ex=6b38c8e3&is=6b377763&hm=0ed68a36e809f37ba6db466698f6acf153ae836059e851587b57c38ac57006a1&",
+        "tipo": "application/pdf",
+        "tamanho": 6379958
+      }
+    ],
+    "embeds": [],
+    "responde_a": null,
+    "reacoes": [],
+    "stickers": []
+  }
+]

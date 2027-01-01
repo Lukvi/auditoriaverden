@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1452142591914279014",
+    "canal_id": "1452141964244942900",
+    "autor": "mylobomb_",
+    "autor_id": "518779273486663695",
+    "bot": false,
+    "conteudo": "𝗚𝗨𝗜𝗔 𝗗𝗘 𝗖𝗢𝗠𝗔𝗡𝗗𝗢𝗦 𝗕𝗔́𝗦𝗜𝗖𝗢𝗦 𝗣𝗔𝗥𝗔 𝗢 𝗕𝗢𝗧:\n\ntul!list = permite que você veja todos os seus personagens\ntul!register \"nome\" nome: text + foto = registra um personagem\ntul!nick \"nome atual\" \"nome novo\" = altera o nome de um personagem\ntul!avatar \"nome do personagem\" + foto nova = altera a foto do personagem\ntul!remove \"nome do personagem\" = exclui o personagem",
+    "data": "2025-12-21T03:36:13.417000+00:00",
+    "editada_em": "2025-12-21T03:37:03.773000+00:00",
+    "fixada": true,
+    "anexos": [],
+    "embeds": [],
+    "responde_a": null,
+    "reacoes": [],
+    "stickers": []
+  }
+]

@@ -1,0 +1,562 @@
+{
+  "inicio": "2027-01-01T21:39:41.627044+00:00",
+  "fim": "2027-01-01T21:46:02.141247+00:00",
+  "servidores": [
+    {
+      "nome": "⇝Verden Af Fortællinger⇜",
+      "id": "1220826115296202875",
+      "canais": [
+        {
+          "canal": "📁⠂site",
+          "id": "1578098223795544304",
+          "arquivo": "1220826115296202875_canal_1578098223795544304_📁⠂site.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌅⠂pântano︲kapenge",
+          "id": "1220864403738722464",
+          "arquivo": "1220826115296202875_canal_1220864403738722464_🌅⠂pântano︲kapenge.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🔲⠂rolagem",
+          "id": "1220862650343362571",
+          "arquivo": "1220826115296202875_canal_1220862650343362571_🔲⠂rolagem.jsonl",
+          "novas_mensagens": 96,
+          "status": "concluido"
+        },
+        {
+          "canal": "👑⠂cidade︲de︲veroogh",
+          "id": "1220864542712664076",
+          "arquivo": "1220826115296202875_canal_1220864542712664076_👑⠂cidade︲de︲veroogh.jsonl",
+          "novas_mensagens": 357,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏴‍☠️⠂manari",
+          "id": "1442163115562107051",
+          "arquivo": "1220826115296202875_canal_1442163115562107051_🏴‍☠️⠂manari.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🕍⠂templo︲casthiel",
+          "id": "1220864113350017154",
+          "arquivo": "1220826115296202875_canal_1220864113350017154_🕍⠂templo︲casthiel.jsonl",
+          "novas_mensagens": 281,
+          "status": "concluido"
+        },
+        {
+          "canal": "🧊⠂aslogy",
+          "id": "1220863513912934451",
+          "arquivo": "1220826115296202875_canal_1220863513912934451_🧊⠂aslogy.jsonl",
+          "novas_mensagens": 1,
+          "status": "concluido"
+        },
+        {
+          "canal": "💀⠂submundo",
+          "id": "1220864335975415828",
+          "arquivo": "1220826115296202875_canal_1220864335975415828_💀⠂submundo.jsonl",
+          "novas_mensagens": 384,
+          "status": "concluido"
+        },
+        {
+          "canal": "📁⠂fichas",
+          "id": "1220862536023543818",
+          "arquivo": "1220826115296202875_canal_1220862536023543818_📁⠂fichas.jsonl",
+          "novas_mensagens": 33,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌅⠂pântano︲nadder",
+          "id": "1220864819285201087",
+          "arquivo": "1220826115296202875_canal_1220864819285201087_🌅⠂pântano︲nadder.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌅⠂rio︲synor",
+          "id": "1220863961793167446",
+          "arquivo": "1220826115296202875_canal_1220863961793167446_🌅⠂rio︲synor.jsonl",
+          "novas_mensagens": 44,
+          "status": "concluido"
+        },
+        {
+          "canal": "rules",
+          "id": "1588664557138747413",
+          "arquivo": "1220826115296202875_canal_1588664557138747413_rules.jsonl",
+          "novas_mensagens": 0,
+          "status": "concluido"
+        },
+        {
+          "canal": "🗑⠂lixeira",
+          "id": "1389281765671305378",
+          "arquivo": "1220826115296202875_canal_1389281765671305378_🗑⠂lixeira.jsonl",
+          "novas_mensagens": 1,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌲⠂floresta︲morke",
+          "id": "1220863273302229033",
+          "arquivo": "1220826115296202875_canal_1220863273302229033_🌲⠂floresta︲morke.jsonl",
+          "novas_mensagens": 50,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌅⠂pântano︲verlaaf",
+          "id": "1220864670651650070",
+          "arquivo": "1220826115296202875_canal_1220864670651650070_🌅⠂pântano︲verlaaf.jsonl",
+          "novas_mensagens": 85,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏴‍☠️⠂ilhabela",
+          "id": "1442163021823869040",
+          "arquivo": "1220826115296202875_canal_1442163021823869040_🏴‍☠️⠂ilhabela.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌅⠂rio︲real",
+          "id": "1220863938766569472",
+          "arquivo": "1220826115296202875_canal_1220863938766569472_🌅⠂rio︲real.jsonl",
+          "novas_mensagens": 7,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏰⠂reino︲de︲avalon",
+          "id": "1220863665767583845",
+          "arquivo": "1220826115296202875_canal_1220863665767583845_🏰⠂reino︲de︲avalon.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌅⠂lago︲ged",
+          "id": "1220863813201432747",
+          "arquivo": "1220826115296202875_canal_1220863813201432747_🌅⠂lago︲ged.jsonl",
+          "novas_mensagens": 694,
+          "status": "concluido"
+        },
+        {
+          "canal": "🛕⠂templo︲yak",
+          "id": "1220863244730630145",
+          "arquivo": "1220826115296202875_canal_1220863244730630145_🛕⠂templo︲yak.jsonl",
+          "novas_mensagens": 15,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌅⠂rio︲úrdrio",
+          "id": "1220864371400642650",
+          "arquivo": "1220826115296202875_canal_1220864371400642650_🌅⠂rio︲úrdrio.jsonl",
+          "novas_mensagens": 10,
+          "status": "concluido"
+        },
+        {
+          "canal": "👑⠂cidade︲de︲nagdaar",
+          "id": "1220864484084678687",
+          "arquivo": "1220826115296202875_canal_1220864484084678687_👑⠂cidade︲de︲nagdaar.jsonl",
+          "novas_mensagens": 595,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌞⠂yettus",
+          "id": "1220864751819558952",
+          "arquivo": "1220826115296202875_canal_1220864751819558952_🌞⠂yettus.jsonl",
+          "novas_mensagens": 12,
+          "status": "concluido"
+        },
+        {
+          "canal": "🧙‍♂️⠂raças︲e︲classes",
+          "id": "1220862589077159957",
+          "arquivo": "1220826115296202875_canal_1220862589077159957_🧙‍♂️⠂raças︲e︲classes.jsonl",
+          "novas_mensagens": 4,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌎⠂mapa",
+          "id": "1220862812616654991",
+          "arquivo": "1220826115296202875_canal_1220862812616654991_🌎⠂mapa.jsonl",
+          "novas_mensagens": 4,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌅⠂intercessão︲dos︲rios",
+          "id": "1220863776300077147",
+          "arquivo": "1220826115296202875_canal_1220863776300077147_🌅⠂intercessão︲dos︲rios.jsonl",
+          "novas_mensagens": 4,
+          "status": "concluido"
+        },
+        {
+          "canal": "⛓⠂destemor",
+          "id": "1220863536494940311",
+          "arquivo": "1220826115296202875_canal_1220863536494940311_⛓⠂destemor.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏴‍☠️⠂barba︲douro",
+          "id": "1442163182876495882",
+          "arquivo": "1220826115296202875_canal_1442163182876495882_🏴‍☠️⠂barba︲douro.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🧊⠂koold",
+          "id": "1220864781142200390",
+          "arquivo": "1220826115296202875_canal_1220864781142200390_🧊⠂koold.jsonl",
+          "novas_mensagens": 1787,
+          "status": "concluido"
+        },
+        {
+          "canal": "👑⠂cidade︲de︲flerin",
+          "id": "1220863203609804872",
+          "arquivo": "1220826115296202875_canal_1220863203609804872_👑⠂cidade︲de︲flerin.jsonl",
+          "novas_mensagens": 12,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌊⠂pântano︲aqueron",
+          "id": "1532208831441014944",
+          "arquivo": "1220826115296202875_canal_1532208831441014944_🌊⠂pântano︲aqueron.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "⛓⠂armada︲de︲merlim",
+          "id": "1220863314796609667",
+          "arquivo": "1220826115296202875_canal_1220863314796609667_⛓⠂armada︲de︲merlim.jsonl",
+          "novas_mensagens": 18,
+          "status": "concluido"
+        },
+        {
+          "canal": "🔺⠂anúncios",
+          "id": "1220862613823426691",
+          "arquivo": "1220826115296202875_canal_1220862613823426691_🔺⠂anúncios.jsonl",
+          "novas_mensagens": 9,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌲⠂floresta︲kartoffel",
+          "id": "1220863741210656858",
+          "arquivo": "1220826115296202875_canal_1220863741210656858_🌲⠂floresta︲kartoffel.jsonl",
+          "novas_mensagens": 178,
+          "status": "concluido"
+        },
+        {
+          "canal": "🥩⠂desfiladeiro︲putrefato",
+          "id": "1532210099840487534",
+          "arquivo": "1220826115296202875_canal_1532210099840487534_🥩⠂desfiladeiro︲putrefato.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏠⠂juttok",
+          "id": "1220868026300239945",
+          "arquivo": "1220826115296202875_canal_1220868026300239945_🏠⠂juttok.jsonl",
+          "novas_mensagens": 7631,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏠⠂barvyl",
+          "id": "1443007746919366758",
+          "arquivo": "1220826115296202875_canal_1443007746919366758_🏠⠂barvyl.jsonl",
+          "novas_mensagens": 920,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌄⠂montainezz",
+          "id": "1220864279675146280",
+          "arquivo": "1220826115296202875_canal_1220864279675146280_🌄⠂montainezz.jsonl",
+          "novas_mensagens": 411,
+          "status": "concluido"
+        },
+        {
+          "canal": "🤖⠂comandos",
+          "id": "1388942944610025472",
+          "arquivo": "1220826115296202875_canal_1388942944610025472_🤖⠂comandos.jsonl",
+          "novas_mensagens": 334,
+          "status": "concluido"
+        },
+        {
+          "canal": "⛺⠂campos︲verderinos",
+          "id": "1220863908160733296",
+          "arquivo": "1220826115296202875_canal_1220863908160733296_⛺⠂campos︲verderinos.jsonl",
+          "novas_mensagens": 185,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌊⠂mar︲venstre",
+          "id": "1220863835922108537",
+          "arquivo": "1220826115296202875_canal_1220863835922108537_🌊⠂mar︲venstre.jsonl",
+          "novas_mensagens": 1241,
+          "status": "concluido"
+        },
+        {
+          "canal": "👑⠂cidade︲de︲jord",
+          "id": "1220864590640971798",
+          "arquivo": "1220826115296202875_canal_1220864590640971798_👑⠂cidade︲de︲jord.jsonl",
+          "novas_mensagens": 841,
+          "status": "concluido"
+        },
+        {
+          "canal": "⛺⠂campos︲malditos",
+          "id": "1220864307143770122",
+          "arquivo": "1220826115296202875_canal_1220864307143770122_⛺⠂campos︲malditos.jsonl",
+          "novas_mensagens": 24,
+          "status": "concluido"
+        },
+        {
+          "canal": "⚓⠂karamarraw",
+          "id": "1220864201925591241",
+          "arquivo": "1220826115296202875_canal_1220864201925591241_⚓⠂karamarraw.jsonl",
+          "novas_mensagens": 231,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏴‍☠️⠂bahabas",
+          "id": "1442163134814224495",
+          "arquivo": "1220826115296202875_canal_1442163134814224495_🏴‍☠️⠂bahabas.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏠⠂villaes",
+          "id": "1220864724367839382",
+          "arquivo": "1220826115296202875_canal_1220864724367839382_🏠⠂villaes.jsonl",
+          "novas_mensagens": 190,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏠⠂geerd",
+          "id": "1220864162322972743",
+          "arquivo": "1220826115296202875_canal_1220864162322972743_🏠⠂geerd.jsonl",
+          "novas_mensagens": 2925,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏴‍☠️⠂norona",
+          "id": "1442163047115391129",
+          "arquivo": "1220826115296202875_canal_1442163047115391129_🏴‍☠️⠂norona.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "⛺⠂ilha︲merkelig",
+          "id": "1220863701628751972",
+          "arquivo": "1220826115296202875_canal_1220863701628751972_⛺⠂ilha︲merkelig.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏠⠂suttbahr",
+          "id": "1220864691216187463",
+          "arquivo": "1220826115296202875_canal_1220864691216187463_🏠⠂suttbahr.jsonl",
+          "novas_mensagens": 202,
+          "status": "concluido"
+        },
+        {
+          "canal": "⛺⠂campos︲sussurrantes",
+          "id": "1220863872433651824",
+          "arquivo": "1220826115296202875_canal_1220863872433651824_⛺⠂campos︲sussurrantes.jsonl",
+          "novas_mensagens": 1,
+          "status": "concluido"
+        },
+        {
+          "canal": "🎲⠂perícias",
+          "id": "1389668893974466560",
+          "arquivo": "1220826115296202875_canal_1389668893974466560_🎲⠂perícias.jsonl",
+          "novas_mensagens": 3,
+          "status": "concluido"
+        },
+        {
+          "canal": "📡⠂sistemas",
+          "status": "erro",
+          "erro": "AttributeError(\"'ForumChannel' object has no attribute 'history'\")"
+        },
+        {
+          "canal": "🏠⠂okse",
+          "id": "1220863921926307860",
+          "arquivo": "1220826115296202875_canal_1220863921926307860_🏠⠂okse.jsonl",
+          "novas_mensagens": 156,
+          "status": "concluido"
+        },
+        {
+          "canal": "🗼⠂muzaloth",
+          "id": "1220863432123748352",
+          "arquivo": "1220826115296202875_canal_1220863432123748352_🗼⠂muzaloth.jsonl",
+          "novas_mensagens": 258,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏠⠂hyjnottir",
+          "id": "1463740669070803096",
+          "arquivo": "1220826115296202875_canal_1463740669070803096_🏠⠂hyjnottir.jsonl",
+          "novas_mensagens": 162,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏠⠂vertaeg",
+          "id": "1220864432230498425",
+          "arquivo": "1220826115296202875_canal_1220864432230498425_🏠⠂vertaeg.jsonl",
+          "novas_mensagens": 64,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏴‍☠️⠂sancarib",
+          "id": "1442163069173371006",
+          "arquivo": "1220826115296202875_canal_1442163069173371006_🏴‍☠️⠂sancarib.jsonl",
+          "novas_mensagens": 3,
+          "status": "concluido"
+        },
+        {
+          "canal": "🧂⠂ruínas︲de︲sal",
+          "id": "1532203974281662637",
+          "arquivo": "1220826115296202875_canal_1532203974281662637_🧂⠂ruínas︲de︲sal.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "📖⠂missões",
+          "id": "1220864228924325980",
+          "arquivo": "1220826115296202875_canal_1220864228924325980_📖⠂missões.jsonl",
+          "novas_mensagens": 58,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏠⠂hjam",
+          "id": "1220864624837263380",
+          "arquivo": "1220826115296202875_canal_1220864624837263380_🏠⠂hjam.jsonl",
+          "novas_mensagens": 10,
+          "status": "concluido"
+        },
+        {
+          "canal": "pra-guardar-as-coisa",
+          "id": "1439753428053004358",
+          "arquivo": "1220826115296202875_canal_1439753428053004358_pra-guardar-as-coisa.jsonl",
+          "novas_mensagens": 7,
+          "status": "concluido"
+        },
+        {
+          "canal": "📜⠂sepulcrário︲coriáceo",
+          "id": "1532210654373478492",
+          "arquivo": "1220826115296202875_canal_1532210654373478492_📜⠂sepulcrário︲coriáceo.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌲⠂floresta︲gron",
+          "id": "1220864858640351242",
+          "arquivo": "1220826115296202875_canal_1220864858640351242_🌲⠂floresta︲gron.jsonl",
+          "novas_mensagens": 646,
+          "status": "concluido"
+        },
+        {
+          "canal": "⚔⠂arena︲chronyth",
+          "id": "1220864144979525742",
+          "arquivo": "1220826115296202875_canal_1220864144979525742_⚔⠂arena︲chronyth.jsonl",
+          "novas_mensagens": 8,
+          "status": "concluido"
+        },
+        {
+          "canal": "👥⠂tupperbox︲bot",
+          "id": "1452141964244942900",
+          "arquivo": "1220826115296202875_canal_1452141964244942900_👥⠂tupperbox︲bot.jsonl",
+          "novas_mensagens": 290,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏴‍☠️⠂golfo︲de︲davy",
+          "id": "1442164629387218984",
+          "arquivo": "1220826115296202875_canal_1442164629387218984_🏴‍☠️⠂golfo︲de︲davy.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏛️⠂a︲necrópole",
+          "id": "1532207263245275136",
+          "arquivo": "1220826115296202875_canal_1532207263245275136_🏛️⠂a︲necrópole.jsonl",
+          "novas_mensagens": 8,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌲⠂floresta︲brottus",
+          "id": "1220864076738068642",
+          "arquivo": "1220826115296202875_canal_1220864076738068642_🌲⠂floresta︲brottus.jsonl",
+          "novas_mensagens": 30,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌅⠂pântano︲palusfor",
+          "id": "1220864017048928378",
+          "arquivo": "1220826115296202875_canal_1220864017048928378_🌅⠂pântano︲palusfor.jsonl",
+          "novas_mensagens": 1190,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏴‍☠️⠂libertalia",
+          "id": "1220863570015813792",
+          "arquivo": "1220826115296202875_canal_1220863570015813792_🏴‍☠️⠂libertalia.jsonl",
+          "novas_mensagens": 959,
+          "status": "concluido"
+        },
+        {
+          "canal": "🕎⠂chat︲dos︲novatos",
+          "id": "1220826115787063378",
+          "arquivo": "1220826115296202875_canal_1220826115787063378_🕎⠂chat︲dos︲novatos.jsonl",
+          "novas_mensagens": 3836,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌊⠂mar︲hojre",
+          "id": "1388999808966201464",
+          "arquivo": "1220826115296202875_canal_1388999808966201464_🌊⠂mar︲hojre.jsonl",
+          "novas_mensagens": 525,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏴‍☠️⠂sodom",
+          "id": "1442163092350963772",
+          "arquivo": "1220826115296202875_canal_1442163092350963772_🏴‍☠️⠂sodom.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🏴‍☠️⠂tortuga",
+          "id": "1442162993734615164",
+          "arquivo": "1220826115296202875_canal_1442162993734615164_🏴‍☠️⠂tortuga.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        },
+        {
+          "canal": "🌅⠂rio︲kejne",
+          "id": "1220863985604100097",
+          "arquivo": "1220826115296202875_canal_1220863985604100097_🌅⠂rio︲kejne.jsonl",
+          "novas_mensagens": 5,
+          "status": "concluido"
+        },
+        {
+          "canal": "⛓⠂calabouço︲motry",
+          "id": "1442915028075548744",
+          "arquivo": "1220826115296202875_canal_1442915028075548744_⛓⠂calabouço︲motry.jsonl",
+          "novas_mensagens": 230,
+          "status": "concluido"
+        },
+        {
+          "canal": "⚙️⠂vermículo",
+          "id": "1532211343367602338",
+          "arquivo": "1220826115296202875_canal_1532211343367602338_⚙️⠂vermículo.jsonl",
+          "novas_mensagens": 2,
+          "status": "concluido"
+        }
+      ]
+    }
+  ],
+  "total_mensagens": 30439,
+  "total_canais": 78,
+  "total_threads": 20,
+  "erros": [
+    "📡⠂sistemas: AttributeError(\"'ForumChannel' object has no attribute 'history'\")"
+  ]
+}
